@@ -1,0 +1,27 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$pin": {
+        ".read": "$pin.matches(/^[0-9]{4}$/)",
+        ".write": "$pin.matches(/^[0-9]{4}$/)",
+        "meta": {
+          ".validate": "newData.hasChildren(['status', 'totalRounds', 'secondsPerRound'])"
+        },
+        "players": {
+          "$playerId": {
+            ".validate": "newData.hasChildren(['name', 'joinedAt', 'totalScore']) && newData.child('name').isString() && newData.child('name').val().length <= 40"
+          }
+        },
+        "answers": {
+          "$roundIndex": {
+            "$playerId": {
+              ".validate": "newData.hasChildren(['guess']) && newData.child('guess').isNumber() && newData.child('guess').val() > 0"
+            }
+          }
+        }
+      }
+    }
+  }
+}

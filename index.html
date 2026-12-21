@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body>
   <div class="app-shell">
@@ -54,6 +54,14 @@
         <p class="scoring-footnote">
           A pontozás szimmetrikus Gauss-görbével működik: ±5% belül <strong>1 000 pt</strong>, 2× eltérésnél <strong>880 pt</strong>, 5×-nél <strong>501 pt</strong>, 10×-nél <strong>243 pt</strong>.
         </p>
+
+        <div class="live-mode-links">
+          <div class="live-mode-label">Többjátékos (kivetítős) mód</div>
+          <div class="live-mode-buttons">
+            <a href="./host.html" class="btn btn-secondary">Élő játék indítása (Admin)</a>
+            <a href="./play.html" class="btn btn-ghost">Csatlakozás élő játékhoz</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -239,6 +247,6 @@
 
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./js/app.js"></script>
+  <script type="module" src="./js/app.js?v=3"></script>
 </body>
 </html>

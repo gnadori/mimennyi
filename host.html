@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi mennyi? — Élő játék (Admin / Kivetítő)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M36 9L16 36h15l-4 19 21-29H33z' fill='%23facc15'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="stylesheet" href="./live.css?v=1">
+</head>
+<body>
+  <div class="live-shell">
+    <!-- Firebase unconfigured notice -->
+    <div id="firebase-notice" class="config-notice hidden" role="alert">
+      <h2>Firebase adatbázis még nincs beállítva</h2>
+      <p>
+        Az élő többjátékos módhoz másold be a saját Firebase projekt adataidat a
+        <code>js/firebase-config.js</code> fájlba. A 5 perces lépésről lépésre leírás itt található:
+        <code>FIREBASE_SETUP.md</code>.
+      </p>
+    </div>
+
+    <!-- Load error -->
+    <div id="load-error" class="error-banner hidden" role="alert">
+      <h2>Hiba történt az adatok betöltésekor</h2>
+      <p id="load-error-msg">Nem sikerült betölteni a <code>mimennyi.json</code> fájlt.</p>
+    </div>
+
+    <!-- 1. SETUP VIEW -->
+    <section id="view-setup" class="screen">
+      <div class="host-card">
+        <a href="./index.html" class="live-topbar-link">← Vissza az egyjátékos módhoz</a>
+        <h1 class="host-title">Mi mennyi? — Élő kivetítős mód</h1>
+        <p class="host-subtitle">
+          A kérdések itt jelennek meg a kivetítőn, a játékosok a saját telefonjukon adják le a becslésüket.
+        </p>
+
+        <div class="setup-grid">
+          <div class="setup-box">
+            <span class="setup-label">Körök száma</span>
+            <div id="round-presets" class="preset-row">
+              <button type="button" class="preset-btn" data-rounds="5">5 kör</button>
+              <button type="button" class="preset-btn active" data-rounds="10">10 kör</button>
+              <button type="button" class="preset-btn" data-rounds="15">15 kör</button>
+            </div>
+          </div>
+
+          <div class="setup-box">
+            <span class="setup-label">Idő kérdésenként</span>
+            <div id="seconds-presets" class="preset-row">
+              <button type="button" class="preset-btn" data-seconds="15">15 mp</button>
+              <button type="button" class="preset-btn" data-seconds="20">20 mp</button>
+              <button type="button" class="preset-btn active" data-seconds="30">30 mp</button>
+              <button type="button" class="preset-btn" data-seconds="45">45 mp</button>
+              <button type="button" class="preset-btn" data-seconds="60">60 mp</button>
+            </div>
+            <label class="custom-seconds-wrap">
+              Egyéni:
+              <input id="custom-seconds" type="number" min="10" max="180" value="30">
+              mp
+            </label>
+          </div>
+        </div>
+
+        <div class="category-block">
+          <div class="category-heading">Kategória</div>
+          <div id="host-category-pills" class="category-pills" role="radiogroup"></div>
+        </div>
+
+        <div style="text-align: center;">
+          <button id="btn-create-room" type="button" class="btn btn-primary btn-lg" disabled>
+            Szoba létrehozása →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LOBBY VIEW -->
+    <section id="view-lobby" class="screen hidden">
+      <div class="lobby-layout">
+        <div class="lobby-join-card">
+          <div class="pin-caption">Szobakód (PIN)</div>
+          <div id="lobby-pin" class="pin-display">0000</div>
+          <div id="lobby-qr" class="qr-frame" aria-label="QR kód a csatlakozáshoz"></div>
+          <div id="lobby-join-url" class="join-url"></div>
+        </div>
+
+        <div class="lobby-players-card">
+          <div class="lobby-players-header">
+            <h2>Csatlakozott játékosok</h2>
+            <span id="lobby-player-count" class="player-count-badge">0 fő</span>
+          </div>
+
+          <div id="lobby-players-grid" class="players-grid">
+            <div class="players-empty">Várakozás a játékosokra... Olvassátok be a QR-kódot vagy írjátok be a kódot a play.html oldalon.</div>
+          </div>
+
+          <div class="lobby-actions">
+            <button id="btn-back-setup" type="button" class="btn btn-ghost">Új beállítások</button>
+            <button id="btn-start-match" type="button" class="btn btn-primary btn-lg" disabled>
+              Játék indítása →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. QUESTION VIEW (PROJECTOR) -->
+    <section id="view-question" class="screen hidden">
+      <header class="host-round-header">
+        <div id="host-round-badge" class="round-badge">1 / 10. kör</div>
+
+        <div class="timer-center">
+          <div id="host-timer-number" class="timer-number">30 mp</div>
+          <div class="timer-track">
+            <div id="host-timer-fill" class="timer-fill"></div>
+          </div>
+        </div>
+
+        <div id="host-answer-counter" class="answer-counter">0 / 0 válasz</div>
+      </header>
+
+      <main class="game-main">
+        <div class="question-meta">
+          <span class="dim-pill">
+            <img id="host-dim-icon" src="" alt="" width="24" height="24">
+            <span id="host-dim-label">Tömeg</span>
+          </span>
+          <span id="host-difficulty-pill" class="difficulty-pill">Közepes</span>
+        </div>
+
+        <h2 id="host-prompt" class="question-prompt">–</h2>
+
+        <div class="comparison-stage projector-stage">
+          <article class="item-card item-target">
+            <div class="item-role">A nagyobb</div>
+            <div class="item-svg-wrap">
+              <img id="host-target-svg" src="" alt="">
+            </div>
+            <h3 id="host-target-name" class="item-name">–</h3>
+            <p id="host-target-note" class="item-note hidden"></p>
+          </article>
+
+          <div class="ratio-bridge">
+            <span class="bridge-symbol">=</span>
+            <div class="bridge-multiplier">? ×</div>
+          </div>
+
+          <article class="item-card item-unit">
+            <div class="item-role">Mértékegység</div>
+            <div class="item-svg-wrap">
+              <img id="host-unit-svg" src="" alt="">
+            </div>
+            <h3 id="host-unit-name" class="item-name">–</h3>
+            <p id="host-unit-note" class="item-note hidden"></p>
+          </article>
+        </div>
+
+        <div class="projector-footer">
+          <button id="btn-force-reveal" type="button" class="btn btn-secondary">
+            Lezárás és kiértékelés
+          </button>
+        </div>
+      </main>
+    </section>
+
+    <!-- 4. REVEAL + TOP 3 VIEW -->
+    <section id="view-reveal" class="screen hidden">
+      <header class="host-round-header">
+        <div id="reveal-round-badge" class="round-badge">1 / 10. kör eredmény</div>
+        <div class="timer-center">
+          <div class="timer-number" style="color: var(--emerald-dark); font-size: 1.2rem;">Lezárva</div>
+        </div>
+        <div id="reveal-answered-stat" class="answer-counter">0 / 0 válasz</div>
+      </header>
+
+      <div class="reveal-compact-banner">
+        <div class="rc-item">
+          <img id="rc-target-svg" src="" alt="">
+          <div>
+            <div id="rc-target-name">–</div>
+            <div id="rc-target-val" class="rc-val">–</div>
+          </div>
+        </div>
+        <div id="rc-ratio" class="rc-ratio">–</div>
+        <div class="rc-item">
+          <img id="rc-unit-svg" src="" alt="">
+          <div>
+            <div id="rc-unit-name">–</div>
+            <div id="rc-unit-val" class="rc-val">–</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-grid-host">
+        <div>
+          <div class="panel" style="margin-bottom: 14px;">
+            <div class="log-scale-legend" style="margin-bottom: 22px;">
+              <span class="legend-item"><span class="legend-dot dot-guess"></span> Játékosok tippjei</span>
+              <span class="legend-item"><span class="legend-dot dot-actual"></span> Megoldás: <strong id="host-legend-actual"></strong></span>
+            </div>
+            <div class="log-scale-track" id="host-log-track" style="margin-bottom: 28px;">
+              <div id="host-guess-dots"></div>
+              <div id="host-marker-actual" class="scale-marker marker-actual">
+                <span class="marker-label">✓</span>
+              </div>
+            </div>
+            <div class="log-scale-labels">
+              <span>1</span>
+              <span>100</span>
+              <span>10e</span>
+              <span>1M</span>
+              <span>100M</span>
+              <span>1Mrd</span>
+            </div>
+          </div>
+
+          <div id="best-round-card" class="best-round-card hidden">
+            <div class="best-round-label">A kör legpontosabb becslője</div>
+            <div id="best-round-name" class="best-round-name">–</div>
+            <div id="best-round-detail" class="best-round-detail">–</div>
+          </div>
+        </div>
+
+        <div class="top3-card">
+          <h3>Top 3 állás</h3>
+          <div id="host-top3-list" class="top3-list"></div>
+          <div style="margin-top: 18px; text-align: right;">
+            <button id="btn-host-next" type="button" class="btn btn-primary btn-lg">
+              Következő kérdés →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FINAL PODIUM VIEW -->
+    <section id="view-podium" class="screen hidden">
+      <div class="podium-wrap">
+        <h2 class="podium-title">Végeredmény</h2>
+        <p class="podium-subtitle">Gratulálunk minden játékosnak!</p>
+
+        <div id="podium-stage" class="podium-stage"></div>
+
+        <div id="full-ranking-wrap" class="full-ranking-wrap hidden">
+          <h3 class="breakdown-title">Teljes rangsor</h3>
+          <div id="full-ranking-list" class="full-ranking-list"></div>
+        </div>
+
+        <div class="summary-actions">
+          <button id="btn-rematch" type="button" class="btn btn-primary btn-lg">
+            Új játék ugyanezekkel a játékosokkal
+          </button>
+          <button id="btn-new-room" type="button" class="btn btn-ghost">
+            Új szoba létrehozása
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script type="module" src="./js/host.js?v=1"></script>
+</body>
+</html>

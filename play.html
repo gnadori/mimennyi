@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi mennyi? — Csatlakozás élő játékhoz</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M36 9L16 36h15l-4 19 21-29H33z' fill='%23facc15'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="stylesheet" href="./live.css?v=1">
+</head>
+<body>
+  <div class="live-shell-mobile">
+    <!-- Firebase unconfigured notice -->
+    <div id="firebase-notice" class="config-notice hidden" role="alert">
+      <h2>Firebase még nincs beállítva</h2>
+      <p>A játékmesternek be kell állítania a <code>js/firebase-config.js</code> fájlt az élő játékhoz.</p>
+    </div>
+
+    <!-- 1. JOIN VIEW -->
+    <section id="view-join" class="screen">
+      <div class="play-card">
+        <a href="./index.html" class="live-topbar-link">← Egyjátékos mód</a>
+        <h1 class="play-brand">Mi mennyi?</h1>
+        <p class="play-subtitle">Add meg a kivetítőn látható 4 jegyű szobakódot!</p>
+
+        <label for="pin-input" class="setup-label" style="text-align: center;">Szobakód (PIN)</label>
+        <input id="pin-input" class="pin-input" type="text" inputmode="numeric" maxlength="4" placeholder="1234" autocomplete="off">
+
+        <div class="name-card">
+          <div class="name-card-meta">
+            <div class="name-card-label">A játékosneved</div>
+            <div id="generated-name" class="name-card-value">–</div>
+          </div>
+          <button id="btn-reroll-name" type="button" class="btn-reroll">Másik név</button>
+        </div>
+
+        <button id="btn-join" type="button" class="btn btn-primary btn-lg play-full-btn">
+          Csatlakozás
+        </button>
+        <p id="join-error" class="input-error hidden" role="alert"></p>
+      </div>
+    </section>
+
+    <!-- 2. WAITING LOBBY -->
+    <section id="view-play-lobby" class="screen hidden">
+      <div class="play-card waiting-box">
+        <div class="play-header" style="justify-content: center; margin-bottom: 18px;">
+          <span id="lobby-pin-tag" class="play-round-tag">Szoba: 0000</span>
+        </div>
+        <h2 class="waiting-title">Csatlakoztál!</h2>
+        <div id="lobby-my-name" class="placement-rank" style="margin: 12px 0 18px;">–</div>
+        <p class="waiting-sub">Figyeld a kivetítőt, a játék hamarosan indul.</p>
+      </div>
+    </section>
+
+    <!-- 3. ANSWER VIEW -->
+    <section id="view-play-question" class="screen hidden">
+      <div class="play-card">
+        <div class="play-header">
+          <span id="play-player-tag" class="play-player-tag">–</span>
+          <span id="play-round-tag" class="play-round-tag">1 / 10. kör</span>
+        </div>
+
+        <div class="timer-center" style="margin-bottom: 8px;">
+          <div id="play-timer-number" class="timer-number">30 mp</div>
+          <div class="timer-track">
+            <div id="play-timer-fill" class="timer-fill"></div>
+          </div>
+        </div>
+
+        <!-- Active guess controls -->
+        <div id="play-input-area">
+          <p class="play-reminder">Nézd a kivetítőt és add meg a becslésed!</p>
+
+          <div class="guess-display-row" style="margin-bottom: 14px;">
+            <div class="guess-input-group">
+              <input id="play-guess-input" type="text" inputmode="decimal" autocomplete="off" value="1000" aria-label="Tipp megadása">
+              <span class="guess-suffix">×</span>
+            </div>
+            <div id="play-guess-readable" class="guess-readable hidden"></div>
+          </div>
+
+          <div class="slider-wrap" style="margin-bottom: 14px;">
+            <input id="play-guess-slider" type="range" min="0" max="9" step="0.005" value="3" aria-label="Logaritmikus tipp csúszka">
+            <div id="play-slider-ticks" class="slider-ticks"></div>
+          </div>
+
+          <div class="nudge-group" style="justify-content: center; margin-bottom: 16px;">
+            <button type="button" class="btn-nudge" data-mult="0.1">÷10</button>
+            <button type="button" class="btn-nudge" data-mult="0.5">÷2</button>
+            <button type="button" class="btn-nudge" data-mult="2">×2</button>
+            <button type="button" class="btn-nudge" data-mult="10">×10</button>
+          </div>
+
+          <button id="btn-play-submit" type="button" class="btn btn-primary btn-lg play-full-btn">
+            Tipp beküldése
+          </button>
+          <p id="play-input-error" class="input-error hidden" role="alert">Adj meg egy pozitív számot!</p>
+        </div>
+
+        <!-- Submitted waiting state -->
+        <div id="play-locked-area" class="waiting-box hidden">
+          <h2 class="waiting-title">Tipp rögzítve</h2>
+          <div id="play-locked-guess" class="placement-rank" style="margin: 8px 0 14px;">–</div>
+          <p class="waiting-sub">Várakozás az idő lejártára és a többi játékosra...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ROUND RESULT VIEW -->
+    <section id="view-play-reveal" class="screen hidden">
+      <div class="play-card">
+        <div class="play-header">
+          <span id="reveal-player-tag" class="play-player-tag">–</span>
+          <span id="reveal-round-tag" class="play-round-tag">1 / 10. kör</span>
+        </div>
+
+        <div id="play-score-box" class="reveal-score-box" style="margin: 0 auto 14px; max-width: 220px;">
+          <div id="play-round-points" class="reveal-points">+0</div>
+          <div class="reveal-points-unit">pont / 1 000</div>
+        </div>
+
+        <div id="play-round-tier" class="reveal-tier" style="text-align: center; margin-bottom: 12px;">–</div>
+
+        <div class="play-result-compare">
+          <div>
+            <span>A tipped</span>
+            <strong id="play-my-guess">–</strong>
+          </div>
+          <div style="text-align: right;">
+            <span>Valós megoldás</span>
+            <strong id="play-actual-val">–</strong>
+          </div>
+        </div>
+
+        <div class="placement-banner">
+          <div id="play-rank-text" class="placement-rank">–</div>
+          <div id="play-total-text" class="placement-sub">–</div>
+          <div id="play-gap-text" class="placement-gap"></div>
+        </div>
+
+        <p class="waiting-sub" style="text-align: center;">Várakozás a következő kérdésre...</p>
+      </div>
+    </section>
+
+    <!-- 5. FINAL PLACEMENT VIEW -->
+    <section id="view-play-podium" class="screen hidden">
+      <div class="play-card" style="text-align: center;">
+        <div class="pin-caption">Végeredmény</div>
+        <h2 id="play-final-name" class="waiting-title" style="margin-bottom: 10px;">–</h2>
+
+        <div class="placement-banner">
+          <div id="play-final-rank" class="placement-rank">–</div>
+          <div id="play-final-score" class="placement-sub">–</div>
+          <div id="play-final-title" class="placement-gap"></div>
+        </div>
+
+        <div id="play-final-top3" class="top3-list" style="margin: 16px 0 18px; text-align: left;"></div>
+        <p class="waiting-sub">Figyeld a kivetítőt! Ha a játékmester új kört indít, automatikusan visszatérsz a váróterembe.</p>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./js/play.js?v=1"></script>
+</body>
+</html>
