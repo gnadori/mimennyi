@@ -100,7 +100,6 @@ const el = {
   markerActual: document.getElementById('marker-actual'),
   btnNext: document.getElementById('btn-next'),
 
-  summaryEmoji: document.getElementById('summary-emoji'),
   newRecordBadge: document.getElementById('new-record-badge'),
   summaryRank: document.getElementById('summary-rank'),
   summaryDesc: document.getElementById('summary-desc'),
@@ -174,10 +173,6 @@ function buildCategoryPills() {
       img.src = `./${svgPath}`;
       img.alt = '';
       btn.appendChild(img);
-    } else {
-      const span = document.createElement('span');
-      span.textContent = '🎲';
-      btn.appendChild(span);
     }
     const text = document.createElement('span');
     text.textContent = label;
@@ -216,12 +211,22 @@ function buildSliderTicks() {
   }
 }
 
+function updateReadableHint(val) {
+  if (Number.isFinite(val) && val >= 10_000) {
+    el.guessReadable.textContent = formatCompactHu(val);
+    el.guessReadable.classList.remove('hidden');
+  } else {
+    el.guessReadable.textContent = '';
+    el.guessReadable.classList.add('hidden');
+  }
+}
+
 function setGuessValue(val, syncInput = true) {
   const clamped = Math.min(MAX_RATIO, Math.max(1, val));
   state.currentGuess = clamped;
   const logPos = Math.min(9, Math.max(0, Math.log10(clamped)));
   el.guessSlider.value = String(logPos);
-  el.guessReadable.textContent = formatCompactHu(clamped);
+  updateReadableHint(clamped);
   el.inputError.classList.add('hidden');
   if (syncInput) {
     el.guessInput.value = formatExactRatioHu(clamped);
@@ -338,7 +343,7 @@ function submitGuess() {
   // Verdict details
   el.revealScoreBox.className = `reveal-score-box tier-${score.tierColor}`;
   el.revealPoints.textContent = `+${formatNumberHu(score.points)}`;
-  el.revealTier.textContent = `${score.emoji} ${score.tierLabel}`;
+  el.revealTier.textContent = score.tierLabel;
 
   if (score.direction === 'exact') {
     el.revealDiff.textContent = '±5%-on belül eltaláltad — tökéletes becslés!';
@@ -391,7 +396,6 @@ function showSummary() {
   const displayHs = Math.max(prevHs, state.totalScore);
   updateHighScoreChip();
 
-  el.summaryEmoji.textContent = rank.emoji;
   el.newRecordBadge.classList.toggle('hidden', !isNewRecord || state.totalScore === 0);
   el.summaryRank.textContent = rank.title;
   el.summaryDesc.textContent = rank.desc;
@@ -459,7 +463,7 @@ async function copyShareText() {
   const text = `Mi mennyi? — ${formatNumberHu(state.totalScore)} / ${formatNumberHu(maxTotal)} pont\n${emojis}`;
   try {
     await navigator.clipboard.writeText(text);
-    showToast('Eredmény vágólapra másolva! 📋');
+    showToast('Eredmény vágólapra másolva!');
   } catch {
     const ta = document.createElement('textarea');
     ta.value = text;
@@ -467,7 +471,7 @@ async function copyShareText() {
     ta.select();
     document.execCommand('copy');
     ta.remove();
-    showToast('Eredmény vágólapra másolva! 📋');
+    showToast('Eredmény vágólapra másolva!');
   }
 }
 
@@ -490,7 +494,7 @@ function wireEvents() {
     const niceVal = roundToNiceSigFigs(Math.pow(10, exp), 3);
     state.currentGuess = niceVal;
     el.guessInput.value = formatExactRatioHu(niceVal);
-    el.guessReadable.textContent = formatCompactHu(niceVal);
+    updateReadableHint(niceVal);
     el.inputError.classList.add('hidden');
   });
 
@@ -500,10 +504,10 @@ function wireEvents() {
       state.currentGuess = parsed;
       const logPos = Math.min(9, Math.max(0, Math.log10(parsed)));
       el.guessSlider.value = String(logPos);
-      el.guessReadable.textContent = formatCompactHu(parsed);
+      updateReadableHint(parsed);
       el.inputError.classList.add('hidden');
     } else {
-      el.guessReadable.textContent = '–';
+      updateReadableHint(NaN);
     }
   });
 

@@ -65,7 +65,7 @@ body {
 .app-shell {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 20px 16px 40px;
+  padding: 14px 16px 24px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -361,7 +361,7 @@ body {
   border: 1px solid var(--border);
   border-radius: 18px;
   padding: 10px 16px;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
   box-shadow: var(--shadow-sm);
 }
 
@@ -449,7 +449,7 @@ body {
 .game-main {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .question-meta {
@@ -523,7 +523,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 18px 16px 20px;
+  padding: 14px 14px 15px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -550,12 +550,12 @@ body {
 }
 
 .item-svg-wrap {
-  width: 128px;
-  height: 128px;
+  width: 108px;
+  height: 108px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .item-svg-wrap img {
@@ -605,11 +605,11 @@ body {
 
 .ratio-bridge {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-width: 92px;
+  min-width: 112px;
 }
 
 .bridge-symbol {
@@ -644,7 +644,7 @@ body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 22px 24px;
+  padding: 16px 20px;
   box-shadow: var(--shadow-md);
 }
 
@@ -825,7 +825,7 @@ body {
   display: flex;
   align-items: center;
   gap: 20px;
-  margin-bottom: 22px;
+  margin-bottom: 14px;
 }
 
 .reveal-score-box {
@@ -889,8 +889,8 @@ body {
   background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: 16px;
-  padding: 14px 18px 12px;
-  margin-bottom: 18px;
+  padding: 12px 16px 10px;
+  margin-bottom: 14px;
 }
 
 .log-scale-legend {
@@ -898,7 +898,7 @@ body {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 30px;
+  margin-bottom: 28px;
   font-size: 0.88rem;
   color: var(--text-muted);
 }
@@ -923,7 +923,7 @@ body {
   height: 12px;
   border-radius: 999px;
   background: #e2e8f0;
-  margin-bottom: 8px;
+  margin-bottom: 28px;
 }
 
 .log-span {
@@ -970,8 +970,8 @@ body {
   white-space: nowrap;
 }
 
-.marker-guess .marker-label { background: var(--primary); }
-.marker-actual .marker-label { background: var(--emerald-dark); }
+.marker-guess .marker-label { background: var(--primary); bottom: 24px; }
+.marker-actual .marker-label { background: var(--emerald-dark); top: 24px; bottom: auto; }
 
 .log-scale-labels {
   display: flex;
@@ -1000,13 +1000,6 @@ body {
 .summary-header {
   text-align: center;
   margin-bottom: 22px;
-}
-
-.summary-emoji {
-  font-size: 3.4rem;
-  line-height: 1;
-  margin-bottom: 8px;
-  animation: popIn 0.45s ease;
 }
 
 .new-record-badge {
@@ -1245,10 +1238,6 @@ body {
 
   .game-header {
     padding: 8px 10px;
-  }
-
-  .brand-mini span:last-child {
-    display: none;
   }
 
   .progress-dot {

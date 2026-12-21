@@ -35,10 +35,10 @@
         </p>
 
         <div class="rule-chips">
-          <span class="chip">🎯 10 kör / játék</span>
-          <span class="chip">📈 Logaritmikus pontozás</span>
-          <span class="chip">✨ Max. 10 000 pont</span>
-          <span id="highscore-chip" class="chip chip-gold hidden">🏆 Rekord: <strong id="highscore-value">0</strong></span>
+          <span class="chip">10 kör / játék</span>
+          <span class="chip">Logaritmikus pontozás</span>
+          <span class="chip">Max. 10 000 pont</span>
+          <span id="highscore-chip" class="chip chip-gold hidden">Rekord: <strong id="highscore-value">0</strong></span>
         </div>
 
         <div class="category-block">
@@ -61,7 +61,6 @@
     <section id="screen-game" class="screen screen-game hidden">
       <header class="game-header">
         <button id="btn-home" class="brand-mini" type="button" title="Vissza a főoldalra">
-          <span class="brand-mini-dot">⚡</span>
           <span>Mi mennyi?</span>
         </button>
 
@@ -101,9 +100,8 @@
 
           <!-- Center ratio badge -->
           <div class="ratio-bridge">
-            <span class="bridge-symbol">÷</span>
-            <div id="bridge-multiplier" class="bridge-multiplier">? ×</div>
             <span class="bridge-symbol">=</span>
+            <div id="bridge-multiplier" class="bridge-multiplier">? ×</div>
           </div>
 
           <!-- Unit (smaller) -->
@@ -126,7 +124,7 @@
               <input id="guess-input" type="text" inputmode="decimal" autocomplete="off" value="100" aria-label="Tipp megadása számmal">
               <span class="guess-suffix">×</span>
             </div>
-            <div id="guess-readable" class="guess-readable">100</div>
+            <div id="guess-readable" class="guess-readable hidden"></div>
           </div>
 
           <div class="slider-wrap">
@@ -156,7 +154,7 @@
               <div class="reveal-points-unit">pont / 1 000</div>
             </div>
             <div class="reveal-verdict">
-              <div id="reveal-tier" class="reveal-tier">🎯 Telitalálat!</div>
+              <div id="reveal-tier" class="reveal-tier">Telitalálat!</div>
               <div id="reveal-diff" class="reveal-diff"></div>
               <div id="reveal-calc" class="reveal-calc"></div>
             </div>
@@ -200,7 +198,6 @@
     <section id="screen-summary" class="screen screen-summary hidden">
       <div class="summary-card">
         <div class="summary-header">
-          <div id="summary-emoji" class="summary-emoji">🏆</div>
           <div id="new-record-badge" class="new-record-badge hidden">Új egyéni rekord!</div>
           <h2 id="summary-rank" class="summary-rank">Nagyságrend-zseni</h2>
           <p id="summary-desc" class="summary-desc"></p>
