@@ -739,7 +739,8 @@ body {
   padding: 0 6px;
 }
 
-#guess-slider {
+#guess-slider,
+#play-guess-slider {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
@@ -750,7 +751,8 @@ body {
   cursor: pointer;
 }
 
-#guess-slider::-webkit-slider-thumb {
+#guess-slider::-webkit-slider-thumb,
+#play-guess-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
   width: 30px;
@@ -763,11 +765,13 @@ body {
   transition: transform 0.12s ease;
 }
 
-#guess-slider::-webkit-slider-thumb:hover {
+#guess-slider::-webkit-slider-thumb:hover,
+#play-guess-slider::-webkit-slider-thumb:hover {
   transform: scale(1.12);
 }
 
-#guess-slider::-moz-range-thumb {
+#guess-slider::-moz-range-thumb,
+#play-guess-slider::-moz-range-thumb {
   width: 24px;
   height: 24px;
   border-radius: 50%;

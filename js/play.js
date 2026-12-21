@@ -7,7 +7,7 @@ import {
   getFinalRank,
   parseGuessInput,
   roundToNiceSigFigs
-} from './game-engine.js';
+} from './game-engine.js?v=2';
 import {
   getRoomPlayers,
   getServerNow,
@@ -17,17 +17,15 @@ import {
   roomExists,
   submitAnswer,
   subscribeRoom
-} from './live-db.js';
-import { generatePlayerName } from './name-generator.js';
+} from './live-db.js?v=2';
+import { generatePlayerName } from './name-generator.js?v=2';
 
 const PLAYER_STORAGE_PREFIX = 'mimennyi_live_player_';
 
 const TICK_DEFS = [
   { exp: 0, label: '1' },
-  { exp: 2, label: '100' },
-  { exp: 4, label: '10e' },
+  { exp: 3, label: '1e' },
   { exp: 6, label: '1M' },
-  { exp: 8, label: '100M' },
   { exp: 9, label: '1Mrd' }
 ];
 

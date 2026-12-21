@@ -5,7 +5,7 @@ import {
   formatExactRatioHu,
   formatNumberHu,
   generateMatch
-} from './game-engine.js';
+} from './game-engine.js?v=2';
 import {
   createRoom,
   getRoundAnswers,
@@ -19,9 +19,9 @@ import {
   resetRoomForNewMatch,
   subscribeRoom,
   subscribeRoundAnswers
-} from './live-db.js';
-import { scoreRoundForRoom } from './live-scoring.js';
-import { generateRoomPin } from './name-generator.js';
+} from './live-db.js?v=2';
+import { scoreRoundForRoom } from './live-scoring.js?v=2';
+import { generateRoomPin } from './name-generator.js?v=2';
 
 const BUCKET_LABELS = {
   easy: 'Kézzelfogható',

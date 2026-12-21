@@ -300,7 +300,10 @@ function addSpaces(intStr) {
 export function formatDecimalHu(n, maxDecimals = 1) {
   const factor = Math.pow(10, maxDecimals);
   const rounded = Math.round(n * factor) / factor;
-  const str = rounded.toFixed(maxDecimals).replace(/\.?0+$/, '');
+  let str = rounded.toFixed(maxDecimals);
+  if (maxDecimals > 0) {
+    str = str.replace(/\.?0+$/, '');
+  }
   const parts = str.split('.');
   const intPart = addSpaces(parts[0]);
   return parts.length > 1 ? `${intPart},${parts[1]}` : intPart;

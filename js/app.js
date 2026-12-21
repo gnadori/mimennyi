@@ -12,7 +12,7 @@ import {
   getFinalRank,
   parseGuessInput,
   roundToNiceSigFigs
-} from './game-engine.js';
+} from './game-engine.js?v=2';
 
 const HIGHSCORE_KEY = 'mimennyi_highscore_v1';
 

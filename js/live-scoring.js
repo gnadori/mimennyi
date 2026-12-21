@@ -1,4 +1,4 @@
-import { calculateScore } from './game-engine.js';
+import { calculateScore } from './game-engine.js?v=2';
 
 export function scoreRoundForRoom(playersMap, answersMap, actual) {
   const players = playersMap || {};
