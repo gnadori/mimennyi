@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Soft green surrounding landscape -->
+  <ellipse cx="64" cy="68" rx="56" ry="38" fill="#bbf7d0"/>
+  <!-- Recognizable Lake Balaton silhouette with Tihany peninsula -->
+  <path d="M12 88 C10 78, 20 66, 36 60 C54 54, 68 50, 74 44 C78 40, 86 42, 84 52 C82 58, 76 58, 78 62 C82 60, 88 50, 96 44 C104 38, 118 36, 118 46 C118 56, 104 68, 88 76 C70 84, 48 92, 28 96 C18 98, 13 94, 12 88 Z" fill="#0ea5e9" stroke="#0369a1" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Turquoise shallows highlight -->
+  <path d="M22 86 C36 78, 56 68, 70 60 M88 58 C96 52, 104 48, 110 47" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Tihany Peninsula accent -->
+  <path d="M77 45 C83 44, 84 54, 78 58 C73 56, 72 48, 77 45 Z" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <!-- Tiny white sailboat on the lake -->
+  <polygon points="44,72 44,54 56,69" fill="#f8fafc" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M38 72 L58 72 L54 77 L42 77 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Subtle north hills -->
+  <path d="M30 48 Q42 36 54 48 M52 44 Q62 32 72 44" fill="#4ade80" stroke="#15803d" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

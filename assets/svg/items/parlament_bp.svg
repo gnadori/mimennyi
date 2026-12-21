@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Danube water reflection -->
+  <rect x="6" y="92" width="116" height="18" rx="6" fill="#0ea5e9"/>
+  <path d="M16 99 L44 99 M54 103 L76 103 M84 99 L112 99" stroke="#bae6fd" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Main Neo-Gothic stone facade wings -->
+  <rect x="10" y="64" width="108" height="30" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <rect x="10" y="60" width="18" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+  <rect x="100" y="60" width="18" height="34" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+  <!-- Iconic red-brown roof strips -->
+  <rect x="8" y="62" width="112" height="6" rx="2" fill="#b91c1c"/>
+  <!-- Red central dome & white drum -->
+  <rect x="48" y="52" width="32" height="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <path d="M46 52 C46 32, 82 32, 82 52 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2.2"/>
+  <path d="M54 52 C54 36, 74 36, 74 52" fill="none" stroke="#fca5a5" stroke-width="1.8"/>
+  <line x1="64" y1="18" x2="64" y2="35" stroke="#7f1d1d" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="60,26 68,26 64,15" fill="#dc2626"/>
+  <!-- Twin flanking Gothic spires -->
+  <g fill="#f8fafc" stroke="#64748b" stroke-width="1.8">
+    <polygon points="33,64 37,40 41,64"/>
+    <polygon points="87,64 91,40 95,64"/>
+    <polygon points="15,60 19,46 23,60"/>
+    <polygon points="105,60 109,46 113,60"/>
+  </g>
+  <!-- Arched windows -->
+  <g fill="#475569">
+    <rect x="16" y="74" width="5" height="11" rx="2.5"/>
+    <rect x="28" y="74" width="5" height="11" rx="2.5"/>
+    <rect x="38" y="74" width="5" height="11" rx="2.5"/>
+    <rect x="52" y="72" width="6" height="14" rx="3"/>
+    <rect x="61" y="72" width="6" height="14" rx="3"/>
+    <rect x="70" y="72" width="6" height="14" rx="3"/>
+    <rect x="85" y="74" width="5" height="11" rx="2.5"/>
+    <rect x="95" y="74" width="5" height="11" rx="2.5"/>
+    <rect x="107" y="74" width="5" height="11" rx="2.5"/>
+  </g>
+</svg>

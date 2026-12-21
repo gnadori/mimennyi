@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="112" rx="38" ry="6.5" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Spout & yellow cap -->
+  <path d="M34 34 L20 20 L29 14 L42 28 Z" fill="#64748b" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="14" y="12" width="16" height="8" rx="2.5" transform="rotate(-35 22 16)" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <!-- Jerrycan body -->
+  <path d="M40 26 L92 26 C98 26, 102 30, 102 36 L102 100 C102 106, 98 110, 92 110 L32 110 C26 110, 22 106, 22 100 L22 44 Z" fill="#ef4444" stroke="#991b1b" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Highlight side -->
+  <path d="M40 26 L56 26 L56 110 L32 110 C26 110, 22 106, 22 100 L22 44 Z" fill="#f87171" fill-opacity="0.45"/>
+  <!-- Handle cutout -->
+  <rect x="64" y="34" width="26" height="12" rx="5" fill="#ffffff" stroke="#991b1b" stroke-width="2.5"/>
+  <!-- Embossed X panel -->
+  <rect x="36" y="54" width="52" height="44" rx="5" fill="#dc2626" stroke="#b91c1c" stroke-width="2"/>
+  <path d="M42 60 L82 92 M82 60 L42 92" stroke="#991b1b" stroke-width="4" stroke-linecap="round" stroke-opacity="0.6"/>
+  <!-- Fuel drop icon in center -->
+  <path d="M62 62 C62 62, 50 76, 50 82 C50 88.6, 55.4 94, 62 94 C68.6 94, 74 88.6, 74 82 C74 76, 62 62, 62 62 Z" fill="#facc15" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M57 81 C57 84, 59 87, 62 88" fill="none" stroke="#fef9c3" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

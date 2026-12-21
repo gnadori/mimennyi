@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <clipPath id="earthPopClip">
+      <circle cx="64" cy="68" r="38"/>
+    </clipPath>
+  </defs>
+  <!-- Globe base -->
+  <circle cx="64" cy="68" r="38" fill="#0ea5e9" stroke="#0369a1" stroke-width="2.8"/>
+  <g clip-path="url(#earthPopClip)" fill="#22c55e">
+    <path d="M38 52 Q52 44 60 58 Q54 72 44 76 Q34 68 38 52 Z"/>
+    <path d="M72 42 Q90 40 94 58 Q88 68 78 66 Q70 58 72 42 Z"/>
+    <path d="M74 74 Q86 72 90 88 Q78 96 72 86 Z"/>
+  </g>
+  <ellipse cx="52" cy="52" rx="14" ry="8" transform="rotate(-28 52 52)" fill="#ffffff" fill-opacity="0.22"/>
+  <!-- Colorful people clustered around the top/sides of Earth -->
+  <g>
+    <!-- Top left -->
+    <circle cx="38" cy="24" r="6.5" fill="#f3c6a5"/>
+    <path d="M27 42 C28 33, 33 30, 38 30 C43 30, 48 33, 49 42 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.6"/>
+    <!-- Top center -->
+    <circle cx="64" cy="18" r="7.5" fill="#e6b08a"/>
+    <path d="M51 38 C52 28, 57 25, 64 25 C71 25, 76 28, 77 38 Z" fill="#ef4444" stroke="#b91c1c" stroke-width="1.8"/>
+    <!-- Top right -->
+    <circle cx="90" cy="24" r="6.5" fill="#d4956a"/>
+    <path d="M79 42 C80 33, 85 30, 90 30 C95 30, 100 33, 101 42 Z" fill="#8b5cf6" stroke="#6d28d9" stroke-width="1.6"/>
+    <!-- Left front -->
+    <circle cx="18" cy="64" r="6.5" fill="#f3c6a5"/>
+    <path d="M8 82 C9 73, 13 70, 18 70 C23 70, 27 73, 28 82 Z" fill="#facc15" stroke="#a16207" stroke-width="1.6"/>
+    <!-- Right front -->
+    <circle cx="110" cy="64" r="6.5" fill="#a16a46"/>
+    <path d="M100 82 C101 73, 105 70, 110 70 C115 70, 119 73, 120 82 Z" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6"/>
+  </g>
+</svg>

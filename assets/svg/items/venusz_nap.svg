@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <clipPath id="venusClip">
+      <circle cx="62" cy="68" r="36"/>
+    </clipPath>
+  </defs>
+  <!-- Small glowing sun in corner -->
+  <circle cx="102" cy="26" r="13" fill="#fde047"/>
+  <circle cx="102" cy="26" r="18" fill="#fef08a" fill-opacity="0.45"/>
+  <!-- Rotation orbit arrow indicating Venus's slow backward spin -->
+  <path d="M18 58 A46 18 0 0 1 106 58" fill="none" stroke="#b45309" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <!-- Golden-amber swirled Venus planet -->
+  <circle cx="62" cy="68" r="36" fill="#f59e0b" stroke="#b45309" stroke-width="2.8"/>
+  <g clip-path="url(#venusClip)">
+    <path d="M22 48 Q46 38 72 48 T106 46 L106 58 Q74 62 48 54 T22 58 Z" fill="#fcd34d" fill-opacity="0.8"/>
+    <path d="M20 68 Q48 58 76 70 T106 66 L106 78 Q72 82 44 74 T20 78 Z" fill="#d97706" fill-opacity="0.7"/>
+    <path d="M22 86 Q50 80 82 88 T106 86 L106 106 L22 106 Z" fill="#b45309" fill-opacity="0.5"/>
+  </g>
+  <ellipse cx="48" cy="50" rx="13" ry="7" transform="rotate(-28 48 50)" fill="#fef9c3" fill-opacity="0.35"/>
+  <!-- Front rotation arrow showing retrograde spin -->
+  <path d="M16 74 A48 16 0 0 0 108 74" fill="none" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M40 83 L32 87 L40 93" fill="none" stroke="#78350f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

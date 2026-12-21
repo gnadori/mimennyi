@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Steam puffs -->
+  <circle cx="36" cy="24" r="5" fill="#e2e8f0"/>
+  <circle cx="54" cy="22" r="6" fill="#cbd5e1"/>
+  <circle cx="72" cy="20" r="5.5" fill="#e2e8f0"/>
+  <!-- 4 Iconic buff & black funnels -->
+  <g transform="skewX(-8) translate(10 0)">
+    <rect x="33" y="32" width="10" height="24" rx="1.5" fill="#d97706" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="33" y="32" width="10" height="6.5" fill="#0f172a"/>
+    <rect x="50" y="32" width="10" height="24" rx="1.5" fill="#d97706" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="50" y="32" width="10" height="6.5" fill="#0f172a"/>
+    <rect x="67" y="32" width="10" height="24" rx="1.5" fill="#d97706" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="67" y="32" width="10" height="6.5" fill="#0f172a"/>
+    <rect x="84" y="32" width="10" height="24" rx="1.5" fill="#d97706" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="84" y="32" width="10" height="6.5" fill="#0f172a"/>
+  </g>
+  <!-- White superstructure decks -->
+  <path d="M22 56 L102 56 L106 72 L18 72 Z" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="20" y1="64" x2="104" y2="64" stroke="#94a3b8" stroke-width="1.8"/>
+  <!-- Black upper hull & red keel -->
+  <path d="M6 68 L118 68 L112 90 L14 90 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M12 83 L114 83 L112 92 L14 92 Z" fill="#dc2626"/>
+  <!-- Gold stripe & tiny portholes -->
+  <line x1="9" y1="73" x2="116" y2="73" stroke="#fbbf24" stroke-width="1.8"/>
+  <g fill="#fef08a">
+    <circle cx="24" cy="78" r="1.5"/><circle cx="34" cy="78" r="1.5"/><circle cx="44" cy="78" r="1.5"/>
+    <circle cx="54" cy="78" r="1.5"/><circle cx="64" cy="78" r="1.5"/><circle cx="74" cy="78" r="1.5"/>
+    <circle cx="84" cy="78" r="1.5"/><circle cx="94" cy="78" r="1.5"/><circle cx="104" cy="78" r="1.5"/>
+  </g>
+  <!-- Ocean waves -->
+  <path d="M6 94 Q22 86 38 94 T70 94 T102 94 T122 94 L122 106 L6 106 Z" fill="#0ea5e9"/>
+  <path d="M6 98 Q24 91 42 98 T78 98 T122 98" fill="none" stroke="#bae6fd" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

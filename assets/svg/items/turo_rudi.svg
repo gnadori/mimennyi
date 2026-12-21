@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="108" rx="44" ry="7" fill="#0f172a" fill-opacity="0.10"/>
+  <g transform="rotate(-32 64 64)">
+    <!-- Crimped wrapper tail -->
+    <polygon points="10,50 22,53 22,75 10,78 13,64" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Exposed chocolate & curd bar -->
+    <rect x="74" y="49" width="38" height="30" rx="5" fill="#451a03" stroke="#290f01" stroke-width="2.5"/>
+    <rect x="78" y="51" width="30" height="7" rx="3" fill="#78350f" fill-opacity="0.65"/>
+    <!-- Cottage cheese cross-section -->
+    <ellipse cx="109" cy="64" rx="7" ry="13.5" fill="#fefce8" stroke="#451a03" stroke-width="2.5"/>
+    <circle cx="108" cy="59" r="1.8" fill="#fde68a"/>
+    <circle cx="110" cy="66" r="2.1" fill="#fde68a"/>
+    <circle cx="107" cy="71" r="1.5" fill="#fde68a"/>
+    <!-- Iconic red polka-dot white wrapper -->
+    <rect x="20" y="47" width="60" height="34" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+    <!-- Red dots -->
+    <circle cx="30" cy="55" r="4.2" fill="#ef4444"/>
+    <circle cx="46" cy="55" r="4.2" fill="#ef4444"/>
+    <circle cx="62" cy="55" r="4.2" fill="#ef4444"/>
+    <circle cx="38" cy="64" r="4.2" fill="#dc2626"/>
+    <circle cx="54" cy="64" r="4.2" fill="#dc2626"/>
+    <circle cx="70" cy="64" r="4.2" fill="#dc2626"/>
+    <circle cx="30" cy="73" r="4.2" fill="#ef4444"/>
+    <circle cx="46" cy="73" r="4.2" fill="#ef4444"/>
+    <circle cx="62" cy="73" r="4.2" fill="#ef4444"/>
+    <!-- Peeled back flap -->
+    <path d="M78 47 L86 43 L86 85 L78 81 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Top blue/red stripe accent -->
+    <rect x="21" y="48" width="58" height="4" fill="#dc2626" fill-opacity="0.25"/>
+  </g>
+</svg>

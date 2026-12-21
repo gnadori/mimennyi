@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="112" rx="28" ry="6" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Positive terminal cap -->
+  <rect x="52" y="14" width="24" height="10" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2.5"/>
+  <rect x="55" y="16" width="8" height="6" rx="1.5" fill="#f1f5f9"/>
+  <!-- Copper top section -->
+  <path d="M40 24 L88 24 C90 24, 92 26, 92 28 L92 52 L36 52 L36 28 C36 26, 38 24, 40 24 Z" fill="#d97706" stroke="#78350f" stroke-width="2.5"/>
+  <rect x="40" y="26" width="16" height="24" fill="#f59e0b"/>
+  <!-- Plus symbol -->
+  <path d="M64 31 L64 45 M57 38 L71 38" stroke="#fef3c7" stroke-width="4" stroke-linecap="round"/>
+  <!-- Gold divider -->
+  <rect x="36" y="51" width="56" height="4" fill="#fbbf24"/>
+  <!-- Dark body -->
+  <path d="M36 55 L92 55 L92 104 C92 107, 90 109, 87 109 L41 109 C38 109, 36 107, 36 104 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="40" y="57" width="14" height="49" fill="#334155"/>
+  <!-- AA label -->
+  <text x="64" y="84" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="900" fill="#f8fafc">AA</text>
+  <line x1="52" y1="93" x2="76" y2="93" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Subtle glass sheen -->
+  <rect x="43" y="28" width="5" height="75" rx="2.5" fill="#ffffff" fill-opacity="0.18"/>
+</svg>

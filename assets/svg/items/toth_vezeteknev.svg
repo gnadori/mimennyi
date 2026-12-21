@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="110" rx="46" ry="7" fill="#0f172a" fill-opacity="0.10"/>
+  <!-- Left person -->
+  <circle cx="34" cy="68" r="10" fill="#f3c6a5"/>
+  <path d="M18 106 C18 88, 25 81, 34 81 C43 81, 50 88, 50 106 Z" fill="#16a34a" stroke="#15803d" stroke-width="2"/>
+  <!-- Right person -->
+  <circle cx="94" cy="68" r="10" fill="#f3c6a5"/>
+  <path d="M78 106 C78 88, 85 81, 94 81 C103 81, 110 88, 110 106 Z" fill="#ef4444" stroke="#b91c1c" stroke-width="2"/>
+  <!-- Center person -->
+  <circle cx="64" cy="62" r="12" fill="#f3c6a5" stroke="#c28e6e" stroke-width="1.5"/>
+  <path d="M44 108 C44 86, 52 78, 64 78 C76 78, 84 86, 84 108 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2.2"/>
+  <!-- Hungarian accent name badge -->
+  <rect x="20" y="16" width="88" height="32" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="3"/>
+  <rect x="21.5" y="17.5" width="85" height="6" rx="4" fill="#ef4444"/>
+  <rect x="21.5" y="40.5" width="85" height="6" rx="4" fill="#16a34a"/>
+  <text x="64" y="38" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" fill="#0f172a">Tóth</text>
+</svg>

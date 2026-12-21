@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="114" rx="40" ry="7" fill="#0f172a" fill-opacity="0.14"/>
+  <!-- Massive reddish-brown giant sequoia trunk -->
+  <path d="M50 113 L56 44 L72 44 L78 113 Z" fill="#9a3412" stroke="#431407" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M50 113 L56 44 L64 44 L64 113 Z" fill="#c2410c" fill-opacity="0.55"/>
+  <!-- Bark texture grooves -->
+  <path d="M58 60 L56 108 M64 52 L64 109 M70 62 L72 108" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+  <!-- Lush towering foliage layers -->
+  <ellipse cx="64" cy="54" rx="34" ry="18" fill="#15803d" stroke="#14532d" stroke-width="2.2"/>
+  <ellipse cx="48" cy="48" rx="18" ry="12" fill="#16a34a"/>
+  <ellipse cx="80" cy="49" rx="18" ry="12" fill="#15803d"/>
+  <ellipse cx="64" cy="36" rx="28" ry="16" fill="#16a34a" stroke="#14532d" stroke-width="2.2"/>
+  <ellipse cx="52" cy="31" rx="14" ry="9" fill="#22c55e"/>
+  <ellipse cx="64" cy="21" rx="19" ry="13" fill="#22c55e" stroke="#14532d" stroke-width="2.2"/>
+  <ellipse cx="60" cy="17" rx="9" ry="6" fill="#4ade80"/>
+</svg>

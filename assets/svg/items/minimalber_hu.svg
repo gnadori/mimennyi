@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="102" rx="44" ry="8" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Modest stack of banknotes -->
+  <g>
+    <rect x="20" y="66" width="76" height="28" rx="4" fill="#047857" stroke="#064e3b" stroke-width="2.2"/>
+    <rect x="20" y="60" width="76" height="26" rx="4" fill="#059669" stroke="#064e3b" stroke-width="2.2"/>
+    <rect x="20" y="54" width="76" height="26" rx="4" fill="#10b981" stroke="#064e3b" stroke-width="2.2"/>
+    <rect x="26" y="59" width="64" height="16" rx="2" fill="#34d399"/>
+    <circle cx="58" cy="67" r="6" fill="#059669"/>
+    <!-- Paper band -->
+    <rect x="50" y="54" width="16" height="40" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  </g>
+  <!-- Small neat pile of coins -->
+  <g>
+    <ellipse cx="96" cy="92" rx="14" ry="5.5" fill="#d97706" stroke="#92400e" stroke-width="2"/>
+    <ellipse cx="96" cy="86" rx="14" ry="5.5" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <ellipse cx="96" cy="80" rx="14" ry="5.5" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+    <ellipse cx="96" cy="80" rx="9" ry="3.2" fill="#fef08a"/>
+  </g>
+  <!-- Subtle Hungarian accent badge -->
+  <rect x="22" y="28" width="30" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="23" y="29" width="28" height="5.5" rx="2" fill="#ef4444"/>
+  <rect x="23" y="39.5" width="28" height="5.5" rx="2" fill="#16a34a"/>
+</svg>

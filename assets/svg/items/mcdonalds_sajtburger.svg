@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="108" rx="46" ry="8" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Bottom bun -->
+  <path d="M20 86 L108 86 C108 98, 98 104, 84 104 L44 104 C30 104, 20 98, 20 86 Z" fill="#f59e0b" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M23 90 L105 90 C102 97, 94 101, 82 101 L46 101 C34 101, 26 97, 23 90 Z" fill="#d97706" fill-opacity="0.45"/>
+  <!-- Beef patty -->
+  <rect x="16" y="70" width="96" height="18" rx="9" fill="#78350f" stroke="#451a03" stroke-width="2.5"/>
+  <path d="M26 75 L46 75 M58 80 L76 80 M88 75 L102 75" stroke="#92400e" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Melted cheddar cheese with triangular drip -->
+  <path d="M18 65 L110 65 L110 71 L86 71 L74 86 L62 71 L18 71 Z" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Pickles & ketchup/mustard accent -->
+  <rect x="26" y="59" width="24" height="7" rx="3.5" fill="#22c55e" stroke="#15803d" stroke-width="1.8"/>
+  <rect x="74" y="59" width="26" height="7" rx="3.5" fill="#22c55e" stroke="#15803d" stroke-width="1.8"/>
+  <path d="M24 62 Q40 56 56 62 T88 62 T104 62" fill="none" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+  <!-- Top bun -->
+  <path d="M18 59 C18 32, 40 22, 64 22 C88 22, 110 32, 110 59 Z" fill="#f59e0b" stroke="#92400e" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M26 49 C34 32, 52 27, 68 27 C52 29, 38 38, 30 53 Z" fill="#fcd34d" fill-opacity="0.75"/>
+  <!-- Sesame seeds -->
+  <ellipse cx="44" cy="38" rx="3.5" ry="2" transform="rotate(-18 44 38)" fill="#fef3c7"/>
+  <ellipse cx="64" cy="33" rx="3.5" ry="2" fill="#fef3c7"/>
+  <ellipse cx="83" cy="39" rx="3.5" ry="2" transform="rotate(18 83 39)" fill="#fef3c7"/>
+  <ellipse cx="53" cy="48" rx="3.2" ry="1.8" transform="rotate(12 53 48)" fill="#fef3c7"/>
+  <ellipse cx="75" cy="48" rx="3.2" ry="1.8" transform="rotate(-12 75 48)" fill="#fef3c7"/>
+</svg>

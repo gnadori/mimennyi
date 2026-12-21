@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="108" rx="34" ry="6" fill="#0f172a" fill-opacity="0.10"/>
+  <!-- Soft aura glow -->
+  <circle cx="64" cy="60" r="44" fill="#cffafe" fill-opacity="0.55"/>
+  <!-- Diamond outline (iconic Koh-i-Noor oval/brilliant profile) -->
+  <polygon points="36,34 92,34 110,56 64,102 18,56" fill="#67e8f9" stroke="#0e7490" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Facets -->
+  <polygon points="36,34 64,34 46,56 18,56" fill="#a5f3fc"/>
+  <polygon points="64,34 92,34 110,56 82,56" fill="#22d3ee"/>
+  <polygon points="64,34 82,56 46,56" fill="#ecfeff"/>
+  <polygon points="18,56 46,56 64,102" fill="#06b6d4"/>
+  <polygon points="46,56 82,56 64,102" fill="#cffafe"/>
+  <polygon points="82,56 110,56 64,102" fill="#0891b2"/>
+  <!-- Table highlight -->
+  <polygon points="46,34 82,34 74,48 54,48" fill="#ffffff" fill-opacity="0.7"/>
+  <!-- Crisp facet lines -->
+  <path d="M18 56 L110 56 M36 34 L46 56 L64 102 L82 56 L92 34 M64 34 L46 56 M64 34 L82 56" fill="none" stroke="#0e7490" stroke-width="1.6" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <!-- Sparkle stars -->
+  <path d="M24 22 L26.5 29 L33.5 31.5 L26.5 34 L24 41 L21.5 34 L14.5 31.5 L21.5 29 Z" fill="#facc15"/>
+  <path d="M104 24 L106 29 L111 31 L106 33 L104 38 L102 33 L97 31 L102 29 Z" fill="#38bdf8"/>
+  <path d="M98 78 L99.5 82 L103.5 83.5 L99.5 85 L98 89 L96.5 85 L92.5 83.5 L96.5 82 Z" fill="#06b6d4"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="62" cy="98" rx="44" ry="8" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Curly pink tail -->
+  <path d="M88 80 C106 80, 118 68, 112 56 C108 48, 98 50, 99 58" fill="none" stroke="#f472b6" stroke-width="5" stroke-linecap="round"/>
+  <!-- Back ear -->
+  <circle cx="52" cy="49" r="12" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="52" cy="49" r="7" fill="#fbcfe8"/>
+  <!-- Feet -->
+  <ellipse cx="44" cy="91" rx="8" ry="4" fill="#f9a8d4"/>
+  <ellipse cx="76" cy="91" rx="9" ry="4" fill="#f9a8d4"/>
+  <!-- Body -->
+  <path d="M28 76 C30 56, 52 50, 72 54 C88 58, 96 72, 92 84 C88 92, 72 93, 56 93 C38 93, 27 88, 28 76 Z" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+  <path d="M36 80 C44 74, 72 74, 84 82 C82 90, 68 92, 54 92 C40 92, 33 87, 36 80 Z" fill="#e2e8f0"/>
+  <!-- Head/snout -->
+  <path d="M40 58 C26 60, 16 70, 16 76 C16 82, 28 84, 42 82 Z" fill="#94a3b8" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Front ear -->
+  <circle cx="46" cy="52" r="12.5" fill="#cbd5e1" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="46" cy="52" r="7.5" fill="#f9a8d4"/>
+  <!-- Nose -->
+  <circle cx="16.5" cy="75.5" r="3.8" fill="#ec4899"/>
+  <!-- Eye -->
+  <circle cx="33" cy="69" r="3.2" fill="#0f172a"/>
+  <circle cx="32" cy="67.8" r="1.1" fill="#ffffff"/>
+  <!-- Whiskers -->
+  <path d="M24 76 L10 72 M24 78 L9 79 M25 80 L12 85" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

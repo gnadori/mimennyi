@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="110" rx="46" ry="7" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Back & front rolled handles -->
+  <path d="M46 46 C46 18, 82 18, 82 46" fill="none" stroke="#9a3412" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M42 48 C42 14, 86 14, 86 48" fill="none" stroke="#c2410c" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Structured trapezoid handbag body -->
+  <path d="M26 44 L102 44 L108 102 C108 106, 105 109, 101 109 L27 109 C23 109, 20 106, 20 102 Z" fill="#ea580c" stroke="#7c2d12" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Front sheen panel -->
+  <path d="M26 44 L64 44 L64 109 L27 109 C23 109, 20 106, 20 102 Z" fill="#f97316" fill-opacity="0.5"/>
+  <!-- Top flap & belt straps -->
+  <path d="M25 44 L103 44 L101 62 C88 64, 76 62, 64 58 C52 62, 40 64, 27 62 Z" fill="#c2410c" stroke="#7c2d12" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="24" y="54" width="32" height="7" rx="2" fill="#9a3412"/>
+  <rect x="72" y="54" width="32" height="7" rx="2" fill="#9a3412"/>
+  <!-- Gold hardware plate & padlock -->
+  <rect x="52" y="53" width="24" height="9" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.8"/>
+  <circle cx="64" cy="57.5" r="2.2" fill="#78350f"/>
+  <path d="M60 64 C60 60, 68 60, 68 64" fill="none" stroke="#b45309" stroke-width="2.2"/>
+  <rect x="58" y="64" width="12" height="14" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.8"/>
+  <!-- Stitching lines -->
+  <line x1="28" y1="98" x2="100" y2="98" stroke="#fed7aa" stroke-width="1.4" stroke-dasharray="3 3" stroke-opacity="0.7"/>
+  <!-- Gold base feet -->
+  <rect x="29" y="108" width="8" height="3" rx="1.5" fill="#fbbf24"/>
+  <rect x="91" y="108" width="8" height="3" rx="1.5" fill="#fbbf24"/>
+</svg>

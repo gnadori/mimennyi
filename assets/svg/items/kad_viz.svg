@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="108" rx="46" ry="7" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Chrome faucet -->
+  <path d="M94 58 L94 34 C94 26, 82 26, 82 34 L82 38" fill="none" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M94 58 L94 34 C94 26, 82 26, 82 34" fill="none" stroke="#cbd5e1" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Running water stream -->
+  <rect x="80" y="38" width="4" height="18" rx="2" fill="#38bdf8"/>
+  <!-- Water surface & bubbles -->
+  <rect x="20" y="50" width="84" height="14" rx="4" fill="#38bdf8"/>
+  <circle cx="32" cy="48" r="8" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1.8"/>
+  <circle cx="46" cy="44" r="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.8"/>
+  <circle cx="62" cy="47" r="8" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1.8"/>
+  <circle cx="40" cy="30" r="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+  <circle cx="56" cy="24" r="5" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <circle cx="70" cy="33" r="3" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.4"/>
+  <!-- Claw feet -->
+  <path d="M32 94 L28 106 M96 94 L100 106" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Bathtub body -->
+  <path d="M16 58 L112 58 L108 78 C106 90, 96 98, 84 98 L44 98 C32 98, 22 90, 20 78 Z" fill="#f8fafc" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 78 C22 90, 32 98, 44 98 L84 98 C96 98, 106 90, 108 78 L109 73 L19 73 Z" fill="#e2e8f0" fill-opacity="0.7"/>
+  <!-- Rolled rim -->
+  <rect x="11" y="54" width="106" height="9" rx="4.5" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+</svg>

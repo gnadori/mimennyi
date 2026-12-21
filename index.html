@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi mennyi? — Fermi becslős játék</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M36 9L16 36h15l-4 19 21-29H33z' fill='%23facc15'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Loading / Error Banner -->
+    <div id="load-error" class="card error-banner hidden" role="alert">
+      <h2>Nem sikerült betölteni a <code>mimennyi.json</code> adatfájlt</h2>
+      <p>Ha közvetlenül fájlként nyitottad meg (<code>file://</code>), indíts egy egyszerű helyi webszervert a mappában (pl. <code>npx serve</code> vagy VS Code Live Server), majd frissítsd az oldalt.</p>
+    </div>
+
+    <!-- START SCREEN -->
+    <section id="screen-start" class="screen screen-start">
+      <div class="start-card">
+        <div class="hero-collage" aria-hidden="true">
+          <div class="hero-bubble b1"><img src="./assets/svg/items/afrikai_elefant.svg" alt=""></div>
+          <div class="hero-bubble b2"><img src="./assets/svg/items/mcdonalds_sajtburger.svg" alt=""></div>
+          <div class="hero-bubble b3"><img src="./assets/svg/items/gizeh_piramis.svg" alt=""></div>
+          <div class="hero-bubble b4"><img src="./assets/svg/items/turo_rudi.svg" alt=""></div>
+        </div>
+
+        <h1 class="brand-title">Mi mennyi?</h1>
+        <p class="hero-subtitle">
+          Tippeld meg, hogy az egyik dolog <strong>hányszorosa</strong> a másiknak!
+          Nem kell pontosan tudnod — a <strong>nagyságrend</strong> számít.
+        </p>
+
+        <div class="rule-chips">
+          <span class="chip">🎯 10 kör / játék</span>
+          <span class="chip">📈 Logaritmikus pontozás</span>
+          <span class="chip">✨ Max. 10 000 pont</span>
+          <span id="highscore-chip" class="chip chip-gold hidden">🏆 Rekord: <strong id="highscore-value">0</strong></span>
+        </div>
+
+        <div class="category-block">
+          <div class="category-heading">Válassz kategóriát</div>
+          <div id="category-pills" class="category-pills" role="radiogroup" aria-label="Kategória választó"></div>
+        </div>
+
+        <button id="btn-start" class="btn btn-primary btn-lg" disabled>
+          Játék indítása
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <p class="scoring-footnote">
+          A pontozás szimmetrikus Gauss-görbével működik: ±5% belül <strong>1 000 pt</strong>, 2× eltérésnél <strong>880 pt</strong>, 5×-nél <strong>501 pt</strong>, 10×-nél <strong>243 pt</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="screen-game" class="screen screen-game hidden">
+      <header class="game-header">
+        <button id="btn-home" class="brand-mini" type="button" title="Vissza a főoldalra">
+          <span class="brand-mini-dot">⚡</span>
+          <span>Mi mennyi?</span>
+        </button>
+
+        <div class="progress-wrap">
+          <div id="progress-dots" class="progress-dots" aria-label="Körök állapota"></div>
+          <div id="round-counter" class="round-counter">1 / 10. kör</div>
+        </div>
+
+        <div class="score-pill">
+          <span class="score-label">Pont</span>
+          <strong id="live-score">0</strong>
+        </div>
+      </header>
+
+      <main class="game-main">
+        <div class="question-meta">
+          <span id="dim-pill" class="dim-pill">
+            <img id="dim-icon" src="" alt="" width="24" height="24">
+            <span id="dim-label">Tömeg</span>
+          </span>
+          <span id="difficulty-pill" class="difficulty-pill">Közepes</span>
+        </div>
+
+        <h2 id="question-prompt" class="question-prompt">Hány jobb oldali adja ki a bal oldali tömegét?</h2>
+
+        <div class="comparison-stage">
+          <!-- Target (larger) -->
+          <article class="item-card item-target">
+            <div class="item-role">A nagyobb</div>
+            <div class="item-svg-wrap">
+              <img id="target-svg" src="" alt="">
+            </div>
+            <h3 id="target-name" class="item-name">–</h3>
+            <p id="target-note" class="item-note hidden"></p>
+            <div id="target-value" class="item-value hidden"></div>
+          </article>
+
+          <!-- Center ratio badge -->
+          <div class="ratio-bridge">
+            <span class="bridge-symbol">÷</span>
+            <div id="bridge-multiplier" class="bridge-multiplier">? ×</div>
+            <span class="bridge-symbol">=</span>
+          </div>
+
+          <!-- Unit (smaller) -->
+          <article class="item-card item-unit">
+            <div class="item-role">Mértékegység</div>
+            <div class="item-svg-wrap">
+              <img id="unit-svg" src="" alt="">
+            </div>
+            <h3 id="unit-name" class="item-name">–</h3>
+            <p id="unit-note" class="item-note hidden"></p>
+            <div id="unit-value" class="item-value hidden"></div>
+          </article>
+        </div>
+
+        <!-- GUESS INPUT PANEL -->
+        <section id="guess-panel" class="panel guess-panel">
+          <div class="guess-display-row">
+            <label for="guess-input" class="guess-caption">A tipped (szorzó):</label>
+            <div class="guess-input-group">
+              <input id="guess-input" type="text" inputmode="decimal" autocomplete="off" value="100" aria-label="Tipp megadása számmal">
+              <span class="guess-suffix">×</span>
+            </div>
+            <div id="guess-readable" class="guess-readable">100</div>
+          </div>
+
+          <div class="slider-wrap">
+            <input id="guess-slider" type="range" min="0" max="9" step="0.005" value="2" aria-label="Logaritmikus tipp csúszka">
+            <div id="slider-ticks" class="slider-ticks"></div>
+          </div>
+
+          <div class="guess-actions-row">
+            <div class="nudge-group" aria-label="Gyors léptetés">
+              <button type="button" class="btn-nudge" data-mult="0.1">÷10</button>
+              <button type="button" class="btn-nudge" data-mult="0.5">÷2</button>
+              <button type="button" class="btn-nudge" data-mult="2">×2</button>
+              <button type="button" class="btn-nudge" data-mult="10">×10</button>
+            </div>
+            <button id="btn-submit" type="button" class="btn btn-primary btn-submit">
+              Tipp elküldése
+            </button>
+          </div>
+          <p id="input-error" class="input-error hidden" role="alert">Adj meg egy pozitív számot (pl. 250, 12 ezer vagy 1,5 millió)!</p>
+        </section>
+
+        <!-- REVEAL PANEL -->
+        <section id="reveal-panel" class="panel reveal-panel hidden">
+          <div class="reveal-top">
+            <div class="reveal-score-box">
+              <div id="reveal-points" class="reveal-points">+880</div>
+              <div class="reveal-points-unit">pont / 1 000</div>
+            </div>
+            <div class="reveal-verdict">
+              <div id="reveal-tier" class="reveal-tier">🎯 Telitalálat!</div>
+              <div id="reveal-diff" class="reveal-diff"></div>
+              <div id="reveal-calc" class="reveal-calc"></div>
+            </div>
+          </div>
+
+          <!-- Visual Logarithmic Scale Comparison -->
+          <div class="log-scale-wrap">
+            <div class="log-scale-legend">
+              <span class="legend-item"><span class="legend-dot dot-guess"></span> Tipped: <strong id="legend-guess"></strong></span>
+              <span class="legend-item"><span class="legend-dot dot-actual"></span> Megoldás: <strong id="legend-actual"></strong></span>
+            </div>
+            <div class="log-scale-track">
+              <div id="log-span" class="log-span"></div>
+              <div id="marker-guess" class="scale-marker marker-guess" title="Tipped">
+                <span class="marker-label">Te</span>
+              </div>
+              <div id="marker-actual" class="scale-marker marker-actual" title="Valós megoldás">
+                <span class="marker-label">✓</span>
+              </div>
+            </div>
+            <div class="log-scale-labels">
+              <span>1</span>
+              <span>100</span>
+              <span>10e</span>
+              <span>1M</span>
+              <span>100M</span>
+              <span>1Mrd</span>
+            </div>
+          </div>
+
+          <div class="reveal-footer">
+            <button id="btn-next" type="button" class="btn btn-primary btn-lg">
+              Következő kör →
+            </button>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <!-- SUMMARY SCREEN -->
+    <section id="screen-summary" class="screen screen-summary hidden">
+      <div class="summary-card">
+        <div class="summary-header">
+          <div id="summary-emoji" class="summary-emoji">🏆</div>
+          <div id="new-record-badge" class="new-record-badge hidden">Új egyéni rekord!</div>
+          <h2 id="summary-rank" class="summary-rank">Nagyságrend-zseni</h2>
+          <p id="summary-desc" class="summary-desc"></p>
+
+          <div class="summary-score-big">
+            <span id="summary-total">0</span>
+            <small>/ 10 000 pont</small>
+          </div>
+
+          <div class="summary-stats">
+            <div class="stat-box">
+              <span class="stat-label">Átlagos eltérés</span>
+              <strong id="summary-avg-factor">–</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Legjobb kör</span>
+              <strong id="summary-best-round">–</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Legjobb eddigi</span>
+              <strong id="summary-highscore">–</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary-actions">
+          <button id="btn-play-again" type="button" class="btn btn-primary">Új játék (10 kör)</button>
+          <button id="btn-share" type="button" class="btn btn-secondary">Eredmény másolása</button>
+          <button id="btn-choose-category" type="button" class="btn btn-ghost">Kategória választása</button>
+        </div>
+
+        <div class="breakdown-wrap">
+          <h3 class="breakdown-title">Körönkénti bontás</h3>
+          <div id="summary-breakdown" class="breakdown-list"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

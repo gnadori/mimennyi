@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="98" rx="48" ry="8" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Tail -->
+  <path d="M98 66 Q112 58 118 46" fill="none" stroke="#78350f" stroke-width="6" stroke-linecap="round"/>
+  <!-- Back legs -->
+  <rect x="44" y="76" width="9" height="20" rx="4.5" fill="#92400e"/>
+  <rect x="86" y="76" width="9" height="20" rx="4.5" fill="#92400e"/>
+  <!-- Long dachshund body -->
+  <rect x="34" y="58" width="68" height="24" rx="12" fill="#b45309" stroke="#78350f" stroke-width="2.5"/>
+  <!-- Tan belly & chest -->
+  <path d="M36 74 C44 82, 86 82, 96 74 L94 78 C86 82, 46 82, 38 78 Z" fill="#f59e0b"/>
+  <!-- Front legs -->
+  <rect x="36" y="76" width="9" height="21" rx="4.5" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+  <ellipse cx="38" cy="96" rx="6" ry="3.2" fill="#f59e0b"/>
+  <rect x="80" y="76" width="9" height="21" rx="4.5" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+  <ellipse cx="82" cy="96" rx="6" ry="3.2" fill="#f59e0b"/>
+  <!-- Neck & head -->
+  <path d="M40 62 L38 42 C38 32, 48 28, 52 38 L52 60 Z" fill="#b45309"/>
+  <path d="M42 36 C32 34, 18 44, 14 48 C10 52, 16 58, 28 56 L46 54 C54 52, 54 38, 42 36 Z" fill="#b45309" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tan snout/eyebrow -->
+  <ellipse cx="26" cy="52" rx="7" ry="3.5" fill="#f59e0b"/>
+  <circle cx="31" cy="44" r="2.6" fill="#0f172a"/>
+  <circle cx="30" cy="43" r="0.9" fill="#ffffff"/>
+  <ellipse cx="32" cy="39.5" rx="2.5" ry="1.4" fill="#f59e0b"/>
+  <!-- Nose -->
+  <circle cx="13" cy="50" r="3.6" fill="#1e293b"/>
+  <!-- Long floppy ear -->
+  <path d="M41 41 C48 42, 52 54, 48 66 C44 72, 36 68, 36 58 C36 49, 38 42, 41 41 Z" fill="#78350f" stroke="#451a03" stroke-width="2"/>
+  <!-- Collar -->
+  <rect x="36" y="57" width="16" height="5" rx="2.5" fill="#ef4444"/>
+  <circle cx="38" cy="63" r="2.5" fill="#fbbf24"/>
+</svg>

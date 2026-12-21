@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Soft sky backdrop -->
+  <circle cx="64" cy="64" r="46" fill="#e0f2fe" fill-opacity="0.7"/>
+  <!-- Huge gliding wings (left & right) -->
+  <path d="M58 60 C38 52, 20 42, 4 38 C16 54, 34 68, 56 72 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M4 38 C12 41, 20 44, 28 47 L22 57 C14 50, 8 44, 4 38 Z" fill="#1e293b"/>
+  <path d="M70 58 C92 48, 108 38, 124 34 C112 52, 92 66, 70 72 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M124 34 C116 37, 106 41, 98 44 L106 55 C114 48, 120 41, 124 34 Z" fill="#1e293b"/>
+  <!-- Body & head -->
+  <ellipse cx="64" cy="68" rx="13" ry="20" transform="rotate(-10 64 68)" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+  <!-- Tail -->
+  <path d="M62 86 L72 98 L58 96 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="58" cy="49" r="9.5" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+  <!-- Long hooked beak -->
+  <path d="M50 47 L38 52 L50 54 Z" fill="#f59e0b" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="54.5" cy="47.5" r="2" fill="#0f172a"/>
+  <!-- Breeze lines -->
+  <path d="M24 88 Q42 84 52 88" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M78 82 Q98 78 112 84" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

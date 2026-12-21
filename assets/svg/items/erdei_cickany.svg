@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="96" rx="44" ry="8" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Slender tail -->
+  <path d="M88 76 Q106 72 116 84" fill="none" stroke="#a8816c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M88 76 Q106 72 116 84" fill="none" stroke="#d6b4a1" stroke-width="2" stroke-linecap="round"/>
+  <!-- Feet -->
+  <path d="M46 86 L38 92" stroke="#d6a593" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M74 86 L68 92" stroke="#d6a593" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Body (tricolor brown shrew) -->
+  <path d="M28 72 C32 54, 54 48, 74 52 C88 55, 96 67, 94 78 C92 85, 82 88, 68 88 L46 88 C34 88, 26 82, 28 72 Z" fill="#7c4a2d" stroke="#451a03" stroke-width="2.5"/>
+  <!-- Lighter flank & cream belly -->
+  <path d="M36 74 C44 66, 70 65, 88 73 C90 80, 82 86, 68 86 L46 86 C38 86, 33 81, 36 74 Z" fill="#b48464"/>
+  <path d="M42 82 C52 77, 74 78, 84 82 C80 86, 72 87, 64 87 L48 87 C44 87, 41 85, 42 82 Z" fill="#e7d5c9"/>
+  <!-- Tiny ear -->
+  <circle cx="48" cy="60" r="4.5" fill="#9a6445" stroke="#451a03" stroke-width="1.8"/>
+  <circle cx="48" cy="60" r="2" fill="#e7b8a8"/>
+  <!-- Characteristic long pointed snout -->
+  <path d="M34 66 L10 73 L30 78 C36 79, 38 72, 34 66 Z" fill="#9a6445" stroke="#451a03" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="11" cy="73" r="3" fill="#451a03"/>
+  <!-- Tiny black eye -->
+  <circle cx="35" cy="67" r="2.2" fill="#0f172a"/>
+  <circle cx="34.4" cy="66.3" r="0.8" fill="#ffffff"/>
+  <!-- Whiskers -->
+  <path d="M22 73 L12 68 M22 75 L11 78" stroke="#451a03" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

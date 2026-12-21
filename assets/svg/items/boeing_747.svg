@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Soft sky backdrop -->
+  <circle cx="64" cy="64" r="46" fill="#e0f2fe" fill-opacity="0.7"/>
+  <!-- Far cloud -->
+  <rect x="20" y="34" width="32" height="10" rx="5" fill="#ffffff"/>
+  <rect x="82" y="90" width="28" height="9" rx="4.5" fill="#ffffff"/>
+  <g transform="rotate(-14 64 64)">
+    <!-- Tail stabilizer -->
+    <path d="M18 58 L8 34 L22 34 L38 58 Z" fill="#0284c7" stroke="#0c4a6e" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Fuselage with iconic 747 upper deck hump -->
+    <path d="M14 66 L22 58 L72 58 C78 52, 84 50, 96 50 C106 50, 118 58, 120 66 C118 71, 108 74, 96 74 L26 74 C18 74, 14 70, 14 66 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Airline cheatline stripe -->
+    <path d="M16 66 L118 66" stroke="#0284c7" stroke-width="3.2"/>
+    <!-- Cockpit & hump windows -->
+    <path d="M100 54 L108 56 L104 59 L99 59 Z" fill="#0f172a"/>
+    <g fill="#38bdf8">
+      <circle cx="38" cy="62" r="1.6"/><circle cx="45" cy="62" r="1.6"/><circle cx="52" cy="62" r="1.6"/>
+      <circle cx="59" cy="62" r="1.6"/><circle cx="66" cy="62" r="1.6"/><circle cx="73" cy="62" r="1.6"/>
+      <circle cx="80" cy="62" r="1.6"/><circle cx="87" cy="62" r="1.6"/>
+    </g>
+    <!-- Swept main wing -->
+    <path d="M62 68 L36 92 L50 92 L82 68 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Two visible underwing engines -->
+    <rect x="44" y="80" width="14" height="8" rx="3" fill="#475569" stroke="#1e293b" stroke-width="1.8"/>
+    <rect x="64" y="72" width="14" height="8" rx="3" fill="#475569" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+</svg>

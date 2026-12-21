@@ -1,0 +1,553 @@
+{
+  "dimensions": {
+    "mass_g": { "label": "Tömeg", "unit": "g", "svg": "assets/svg/dimensions/mass_g.svg" },
+    "volume_l": { "label": "Térfogat", "unit": "l", "svg": "assets/svg/dimensions/volume_l.svg" },
+    "time_s": { "label": "Időtartam / Életkor", "unit": "s", "svg": "assets/svg/dimensions/time_s.svg" },
+    "length_m": { "label": "Hossz / Magasság / Távolság", "unit": "m", "svg": "assets/svg/dimensions/length_m.svg" },
+    "area_m2": { "label": "Terület", "unit": "m2", "svg": "assets/svg/dimensions/area_m2.svg" },
+    "energy_j": { "label": "Energia", "unit": "J", "svg": "assets/svg/dimensions/energy_j.svg" },
+    "count": { "label": "Darabszám / Létszám", "unit": "db", "svg": "assets/svg/dimensions/count.svg" },
+    "price_usd": { "label": "Becsült ár / Érték", "unit": "USD", "svg": "assets/svg/dimensions/price_usd.svg" }
+  },
+  "items": [
+    {
+      "id": "muslica",
+      "name": "Egy muslica",
+      "tags": ["allat", "mini"],
+      "svg": "assets/svg/items/muslica.svg",
+      "values": {
+        "mass_g": { "value": 0.0008 },
+        "length_m": { "value": 0.0025, "note": "testhossza" },
+        "time_s": { "value": 2592000, "note": "átlagos élettartama" },
+        "count": { "value": 500, "note": "egy nőstény által élete során lerakott peték becsült száma" }
+      }
+    },
+    {
+      "id": "rizsszem",
+      "name": "Egy szem rizs",
+      "tags": ["etel", "mini"],
+      "svg": "assets/svg/items/rizsszem.svg",
+      "values": {
+        "mass_g": { "value": 0.025 },
+        "length_m": { "value": 0.006 },
+        "energy_j": { "value": 380 }
+      }
+    },
+    {
+      "id": "erdei_cickany",
+      "name": "Egy erdei cickány",
+      "tags": ["allat", "mini"],
+      "svg": "assets/svg/items/erdei_cickany.svg",
+      "values": {
+        "mass_g": { "value": 8 },
+        "length_m": { "value": 0.075, "note": "testhossza farok nélkül" },
+        "time_s": { "value": 47300000, "note": "átlagos élettartama" }
+      }
+    },
+    {
+      "id": "hazi_eger",
+      "name": "Egy házi egér",
+      "tags": ["allat", "kicsi"],
+      "svg": "assets/svg/items/hazi_eger.svg",
+      "values": {
+        "mass_g": { "value": 20 },
+        "length_m": { "value": 0.09, "note": "testhossza farok nélkül" },
+        "time_s": { "value": 63072000, "note": "átlagos élettartama" },
+        "volume_l": { "value": 0.02 }
+      }
+    },
+    {
+      "id": "aa_elem",
+      "name": "Egy alkáli AA elem",
+      "tags": ["targy", "energia"],
+      "svg": "assets/svg/items/aa_elem.svg",
+      "values": {
+        "mass_g": { "value": 23 },
+        "length_m": { "value": 0.0505 },
+        "volume_l": { "value": 0.008 },
+        "energy_j": { "value": 13500 },
+        "price_usd": { "value": 1 }
+      }
+    },
+    {
+      "id": "turo_rudi",
+      "name": "Egy klasszikus Túró Rudi",
+      "tags": ["etel", "magyar"],
+      "svg": "assets/svg/items/turo_rudi.svg",
+      "values": {
+        "mass_g": { "value": 30 },
+        "length_m": { "value": 0.11 },
+        "energy_j": { "value": 440000 },
+        "price_usd": { "value": 0.65 }
+      }
+    },
+    {
+      "id": "pingpong_labda",
+      "name": "Egy pingponglabda",
+      "tags": ["sport", "targy"],
+      "svg": "assets/svg/items/pingpong_labda.svg",
+      "values": {
+        "mass_g": { "value": 2.7 },
+        "length_m": { "value": 0.04, "note": "átmérője" },
+        "volume_l": { "value": 0.0335 },
+        "price_usd": { "value": 0.5 }
+      }
+    },
+    {
+      "id": "mcdonalds_sajtburger",
+      "name": "Egy McDonald's sajtburger",
+      "tags": ["etel", "hetkoznapi"],
+      "svg": "assets/svg/items/mcdonalds_sajtburger.svg",
+      "values": {
+        "mass_g": { "value": 115 },
+        "length_m": { "value": 0.095, "note": "átmérője" },
+        "energy_j": { "value": 1255000 },
+        "price_usd": { "value": 2.5 }
+      }
+    },
+    {
+      "id": "okostelefon",
+      "name": "Egy átlagos okostelefon",
+      "tags": ["tech", "targy"],
+      "svg": "assets/svg/items/okostelefon.svg",
+      "values": {
+        "mass_g": { "value": 190 },
+        "length_m": { "value": 0.15 },
+        "area_m2": { "value": 0.011, "note": "kijelző/előlap felülete" },
+        "energy_j": { "value": 65000, "note": "teljes akkumulátortöltése" },
+        "price_usd": { "value": 700 }
+      }
+    },
+    {
+      "id": "galamb",
+      "name": "Egy parlagi galamb",
+      "tags": ["allat", "kicsi"],
+      "svg": "assets/svg/items/galamb.svg",
+      "values": {
+        "mass_g": { "value": 350 },
+        "length_m": { "value": 0.33, "note": "testhossza" },
+        "time_s": { "value": 189000000, "note": "átlagos élettartama" },
+        "count": { "value": 420, "note": "szárnycsapásainak száma percenként repülés közben" }
+      }
+    },
+    {
+      "id": "birkin_taska",
+      "name": "Egy Hermès Birkin táska",
+      "tags": ["targy", "luxus"],
+      "svg": "assets/svg/items/birkin_taska.svg",
+      "values": {
+        "mass_g": { "value": 1000 },
+        "length_m": { "value": 0.35, "note": "szélessége (35 cm-es modell)" },
+        "volume_l": { "value": 15 },
+        "price_usd": { "value": 15000, "note": "bolti alapára (35 cm-es modell)" }
+      }
+    },
+    {
+      "id": "kohinoor_gyemant",
+      "name": "A Koh-i-Noor gyémánt",
+      "tags": ["targy", "luxus", "tortenelem"],
+      "svg": "assets/svg/items/kohinoor_gyemant.svg",
+      "values": {
+        "mass_g": { "value": 21.1 },
+        "length_m": { "value": 0.0417, "note": "hossza (legnagyobb átmérője)" },
+        "price_usd": { "value": 400000000, "note": "becsült eszmei értéke (hivatalosan felbecsülhetetlen)" }
+      }
+    },
+    {
+      "id": "minimalber_hu",
+      "name": "Magyar havi minimálbér",
+      "tags": ["penz", "magyar"],
+      "svg": "assets/svg/items/minimalber_hu.svg",
+      "values": {
+        "price_usd": { "value": 625, "note": "becsült nettó összege (2026)" }
+      }
+    },
+    {
+      "id": "atlagkereset_hu",
+      "name": "Magyar havi átlagkereset",
+      "tags": ["penz", "magyar"],
+      "svg": "assets/svg/items/atlagkereset_hu.svg",
+      "values": {
+        "price_usd": { "value": 1350, "note": "becsült nettó összege (2026)" }
+      }
+    },
+    {
+      "id": "tacsko",
+      "name": "Egy standard tacskó",
+      "tags": ["allat", "kozepes"],
+      "svg": "assets/svg/items/tacsko.svg",
+      "values": {
+        "mass_g": { "value": 9000 },
+        "length_m": { "value": 0.75, "note": "testhossza" },
+        "time_s": { "value": 410000000, "note": "átlagos élettartama" },
+        "volume_l": { "value": 9 }
+      }
+    },
+    {
+      "id": "albatrosz",
+      "name": "Egy vándoralbatrosz",
+      "tags": ["allat", "kozepes", "hosszu_eletu"],
+      "svg": "assets/svg/items/albatrosz.svg",
+      "values": {
+        "mass_g": { "value": 9000 },
+        "length_m": { "value": 3.1, "note": "szárnyfesztávolsága" },
+        "time_s": { "value": 1576800000, "note": "átlagos élettartama" }
+      }
+    },
+    {
+      "id": "ember_atlag",
+      "name": "Egy átlagos felnőtt ember",
+      "tags": ["ember", "kozepes"],
+      "svg": "assets/svg/items/ember_atlag.svg",
+      "values": {
+        "mass_g": { "value": 70000 },
+        "length_m": { "value": 1.7, "note": "testmagassága" },
+        "area_m2": { "value": 1.8, "note": "testfelülete" },
+        "volume_l": { "value": 68 },
+        "time_s": { "value": 2300000000, "note": "átlagos várható élettartama" },
+        "energy_j": { "value": 8368000, "note": "napi energiaigénye (2000 kcal)" },
+        "count": { "value": 30000000000000, "note": "testének sejtszáma" }
+      }
+    },
+    {
+      "id": "emberi_hajszalak",
+      "name": "Egy ember fején lévő hajszálak",
+      "tags": ["ember", "biologia"],
+      "svg": "assets/svg/items/emberi_hajszalak.svg",
+      "values": {
+        "count": { "value": 100000, "note": "átlagos száma" }
+      }
+    },
+    {
+      "id": "kad_viz",
+      "name": "Egy teleengedett fürdőkád",
+      "tags": ["targy", "hetkoznapi"],
+      "svg": "assets/svg/items/kad_viz.svg",
+      "values": {
+        "mass_g": { "value": 180000, "note": "a benne lévő víz tömege" },
+        "volume_l": { "value": 180 },
+        "length_m": { "value": 1.7 },
+        "area_m2": { "value": 1.2 }
+      }
+    },
+    {
+      "id": "egy_liter_benzin",
+      "name": "Egy liter benzin",
+      "tags": ["energia", "hetkoznapi"],
+      "svg": "assets/svg/items/egy_liter_benzin.svg",
+      "values": {
+        "mass_g": { "value": 750 },
+        "volume_l": { "value": 1 },
+        "energy_j": { "value": 34200000, "note": "égési energiája" },
+        "price_usd": { "value": 1.7 }
+      }
+    },
+    {
+      "id": "szemelyauto",
+      "name": "Egy átlagos személyautó",
+      "tags": ["jarmu", "targy"],
+      "svg": "assets/svg/items/szemelyauto.svg",
+      "values": {
+        "mass_g": { "value": 1400000 },
+        "length_m": { "value": 4.4 },
+        "area_m2": { "value": 8, "note": "alapterülete" },
+        "volume_l": { "value": 12000, "note": "befoglaló térfogata" },
+        "price_usd": { "value": 30000 }
+      }
+    },
+    {
+      "id": "bkv_busz",
+      "name": "Egy szóló városi busz",
+      "tags": ["jarmu", "magyar"],
+      "svg": "assets/svg/items/bkv_busz.svg",
+      "values": {
+        "mass_g": { "value": 12000000 },
+        "length_m": { "value": 12 },
+        "area_m2": { "value": 30, "note": "alapterülete" },
+        "volume_l": { "value": 95000, "note": "befoglaló térfogata" },
+        "price_usd": { "value": 300000 }
+      }
+    },
+    {
+      "id": "galapagosi_teknos",
+      "name": "Egy galapagosi óriásteknős",
+      "tags": ["allat", "hosszu_eletu"],
+      "svg": "assets/svg/items/galapagosi_teknos.svg",
+      "values": {
+        "mass_g": { "value": 250000 },
+        "length_m": { "value": 1.5, "note": "páncélhossza" },
+        "time_s": { "value": 4730400000, "note": "átlagos élettartama (~150 év)" }
+      }
+    },
+    {
+      "id": "afrikai_elefant",
+      "name": "Egy felnőtt afrikai elefánt",
+      "tags": ["allat", "nagy"],
+      "svg": "assets/svg/items/afrikai_elefant.svg",
+      "values": {
+        "mass_g": { "value": 6000000, "note": "kifejlett bika átlagos tömege" },
+        "length_m": { "value": 6.5, "note": "testhossza (ormánytól farokig)" },
+        "volume_l": { "value": 6000 },
+        "time_s": { "value": 2050000000, "note": "átlagos élettartama" },
+        "count": { "value": 26, "note": "fogainak száma élete során (24 őrlő + 2 agyar)" }
+      }
+    },
+    {
+      "id": "kek_balna",
+      "name": "Egy felnőtt kék bálna",
+      "tags": ["allat", "orias"],
+      "svg": "assets/svg/items/kek_balna.svg",
+      "values": {
+        "mass_g": { "value": 150000000 },
+        "length_m": { "value": 25 },
+        "volume_l": { "value": 145000 },
+        "time_s": { "value": 2680000000, "note": "átlagos élettartama" }
+      }
+    },
+    {
+      "id": "mammutfenyo",
+      "name": "Egy óriás mammutfenyő",
+      "tags": ["noveny", "orias", "hosszu_eletu"],
+      "svg": "assets/svg/items/mammutfenyo.svg",
+      "values": {
+        "mass_g": { "value": 1900000000, "note": "General Sherman becsült tömege" },
+        "length_m": { "value": 84, "note": "magassága" },
+        "volume_l": { "value": 1487000, "note": "törzstérfogata" },
+        "time_s": { "value": 75700000000, "note": "becsült kora (~2400 év)" }
+      }
+    },
+    {
+      "id": "focipalya",
+      "name": "Egy szabványos focipálya",
+      "tags": ["sport", "hely"],
+      "svg": "assets/svg/items/focipalya.svg",
+      "values": {
+        "length_m": { "value": 105 },
+        "area_m2": { "value": 7140 }
+      }
+    },
+    {
+      "id": "olimpiai_medence",
+      "name": "Egy olimpiai úszómedence",
+      "tags": ["sport", "hely"],
+      "svg": "assets/svg/items/olimpiai_medence.svg",
+      "values": {
+        "length_m": { "value": 50 },
+        "area_m2": { "value": 1250 },
+        "volume_l": { "value": 2500000 },
+        "mass_g": { "value": 2500000000, "note": "a benne lévő víz tömege" }
+      }
+    },
+    {
+      "id": "puskas_arena",
+      "name": "A Puskás Aréna",
+      "tags": ["epulet", "sport", "magyar"],
+      "svg": "assets/svg/items/puskas_arena.svg",
+      "values": {
+        "count": { "value": 67155, "note": "férőhelyeinek száma labdarúgó-mérkőzésen" },
+        "length_m": { "value": 50.7, "note": "magassága" },
+        "area_m2": { "value": 60703, "note": "beépített alapterülete" },
+        "time_s": { "value": 220900000, "note": "életkora (2019 óta)" }
+      }
+    },
+    {
+      "id": "szabadsag_szobor",
+      "name": "A Szabadság-szobor",
+      "tags": ["epulet", "vilag"],
+      "svg": "assets/svg/items/szabadsag_szobor.svg",
+      "values": {
+        "mass_g": { "value": 204000000, "note": "csak maga a szobor, talapzat nélkül" },
+        "length_m": { "value": 93, "note": "magassága talapzattal" },
+        "time_s": { "value": 4415000000, "note": "életkora (1886 óta)" }
+      }
+    },
+    {
+      "id": "parlament_bp",
+      "name": "A budapesti Parlament",
+      "tags": ["epulet", "magyar"],
+      "svg": "assets/svg/items/parlament_bp.svg",
+      "values": {
+        "length_m": { "value": 268 },
+        "area_m2": { "value": 17745 },
+        "time_s": { "value": 3910000000, "note": "életkora (1902-es első ülés óta)" }
+      }
+    },
+    {
+      "id": "titanic",
+      "name": "Az RMS Titanic",
+      "tags": ["jarmu", "tortenelem", "orias"],
+      "svg": "assets/svg/items/titanic.svg",
+      "values": {
+        "mass_g": { "value": 53150000000, "note": "teljes terhelésű vízkiszorítása (~53 150 t)" },
+        "length_m": { "value": 269 },
+        "time_s": { "value": 3595000000, "note": "1912 óta eltelt idő" },
+        "price_usd": { "value": 245000000, "note": "inflációval korrigált építési költsége" }
+      }
+    },
+    {
+      "id": "eiffel_torony",
+      "name": "Az Eiffel-torony",
+      "tags": ["epulet", "vilag"],
+      "svg": "assets/svg/items/eiffel_torony.svg",
+      "values": {
+        "mass_g": { "value": 10100000000 },
+        "length_m": { "value": 330, "note": "magassága" },
+        "area_m2": { "value": 15625, "note": "alapterülete" },
+        "time_s": { "value": 4320000000, "note": "életkora (1889 óta)" }
+      }
+    },
+    {
+      "id": "gizeh_piramis",
+      "name": "A gízai nagy piramis",
+      "tags": ["epulet", "tortenelem"],
+      "svg": "assets/svg/items/gizeh_piramis.svg",
+      "values": {
+        "mass_g": { "value": 5900000000000 },
+        "length_m": { "value": 139, "note": "jelenlegi magassága" },
+        "area_m2": { "value": 52900, "note": "alapterülete" },
+        "volume_l": { "value": 2583000000 },
+        "time_s": { "value": 144500000000, "note": "becsült életkora" },
+        "count": { "value": 2300000, "note": "kőtömbjeinek becsült száma" }
+      }
+    },
+    {
+      "id": "boeing_747",
+      "name": "Egy Boeing 747-es utasszállító",
+      "tags": ["jarmu", "orias"],
+      "svg": "assets/svg/items/boeing_747.svg",
+      "values": {
+        "mass_g": { "value": 183500000, "note": "üres tömege (747-400)" },
+        "length_m": { "value": 70.6, "note": "hossza (747-400)" },
+        "price_usd": { "value": 250000000, "note": "gyártáskori listaára (747-400)" }
+      }
+    },
+    {
+      "id": "villamcsapas",
+      "name": "Egy átlagos villámcsapás",
+      "tags": ["termeszet", "energia"],
+      "svg": "assets/svg/items/villamcsapas.svg",
+      "values": {
+        "energy_j": { "value": 1000000000, "note": "energiája" },
+        "time_s": { "value": 0.2, "note": "egy teljes villámcsapás átlagos időtartama" },
+        "length_m": { "value": 5000 }
+      }
+    },
+    {
+      "id": "paksi_atomeromu",
+      "name": "A Paksi Atomerőmű",
+      "tags": ["epulet", "energia", "magyar"],
+      "svg": "assets/svg/items/paksi_atomeromu.svg",
+      "values": {
+        "energy_j": { "value": 172800000000000, "note": "1 napi termelése" },
+        "area_m2": { "value": 2140000, "note": "1–4. blokk kerített üzemi területe (~214 ha)" },
+        "time_s": { "value": 1388000000, "note": "életkora (1982 óta)" }
+      }
+    },
+    {
+      "id": "venusz_nap",
+      "name": "Egy Vénusz-nap",
+      "tags": ["ur", "ido"],
+      "svg": "assets/svg/items/venusz_nap.svg",
+      "values": {
+        "time_s": { "value": 20995200, "note": "1 sziderikus tengely körüli fordulat (~243 földi nap)" }
+      }
+    },
+    {
+      "id": "bp_becs",
+      "name": "Budapest–Bécs távolság",
+      "tags": ["foldrajz", "magyar"],
+      "svg": "assets/svg/items/bp_becs.svg",
+      "values": {
+        "length_m": { "value": 215000, "note": "légvonalban" }
+      }
+    },
+    {
+      "id": "balaton",
+      "name": "A Balaton",
+      "tags": ["foldrajz", "magyar"],
+      "svg": "assets/svg/items/balaton.svg",
+      "values": {
+        "length_m": { "value": 77000 },
+        "area_m2": { "value": 594000000, "note": "vízfelülete" },
+        "volume_l": { "value": 1900000000000, "note": "víztérfogata" }
+      }
+    },
+    {
+      "id": "vatikan",
+      "name": "A Vatikán",
+      "tags": ["foldrajz", "orszag"],
+      "svg": "assets/svg/items/vatikan.svg",
+      "values": {
+        "area_m2": { "value": 440000 },
+        "count": { "value": 800, "note": "állampolgárainak/lakosainak becsült száma" }
+      }
+    },
+    {
+      "id": "magyarorszag",
+      "name": "Magyarország",
+      "tags": ["foldrajz", "magyar"],
+      "svg": "assets/svg/items/magyarorszag.svg",
+      "values": {
+        "area_m2": { "value": 93030000000 },
+        "count": { "value": 9500000, "note": "lakossága (2026)" }
+      }
+    },
+    {
+      "id": "fold_lakossag",
+      "name": "A Föld teljes lakossága",
+      "tags": ["ember", "orias"],
+      "svg": "assets/svg/items/fold_lakossag.svg",
+      "values": {
+        "count": { "value": 8200000000 }
+      }
+    },
+    {
+      "id": "fold_egyenlito",
+      "name": "A Föld egyenlítői kerülete",
+      "tags": ["foldrajz", "orias"],
+      "svg": "assets/svg/items/fold_egyenlito.svg",
+      "values": {
+        "length_m": { "value": 40075000 }
+      }
+    },
+    {
+      "id": "fold_hold_tavolsag",
+      "name": "A Föld–Hold távolság",
+      "tags": ["ur", "orias"],
+      "svg": "assets/svg/items/fold_hold_tavolsag.svg",
+      "values": {
+        "length_m": { "value": 384400000, "note": "átlagosan" }
+      }
+    },
+    {
+      "id": "toth_vezeteknev",
+      "name": "A Tóth vezetéknevű emberek",
+      "tags": ["ember", "magyar"],
+      "svg": "assets/svg/items/toth_vezeteknev.svg",
+      "values": {
+        "count": { "value": 198000, "note": "száma Magyarországon" }
+      }
+    },
+    {
+      "id": "li_vezeteknev",
+      "name": "A Li vezetéknevű emberek",
+      "tags": ["ember", "vilag"],
+      "svg": "assets/svg/items/li_vezeteknev.svg",
+      "values": {
+        "count": { "value": 100000000, "note": "száma világszerte" }
+      }
+    },
+    {
+      "id": "mona_lisa",
+      "name": "A Mona Lisa festmény",
+      "tags": ["muveszet", "tortenelem"],
+      "svg": "assets/svg/items/mona_lisa.svg",
+      "values": {
+        "length_m": { "value": 0.77, "note": "magassága" },
+        "area_m2": { "value": 0.41 },
+        "time_s": { "value": 16500000000, "note": "becsült életkora" },
+        "price_usd": { "value": 1000000000, "note": "becsült értéke (1962-es biztosítási érték inflálva)" }
+      }
+    }
+  ]
+}

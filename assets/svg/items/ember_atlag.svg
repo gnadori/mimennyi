@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="114" rx="26" ry="6" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Legs / trousers -->
+  <rect x="49" y="72" width="13" height="38" rx="6" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <rect x="66" y="72" width="13" height="38" rx="6" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <!-- Shoes -->
+  <ellipse cx="52" cy="110" rx="9" ry="4.5" fill="#1e293b"/>
+  <ellipse cx="76" cy="110" rx="9" ry="4.5" fill="#1e293b"/>
+  <!-- Arms -->
+  <rect x="33" y="42" width="11" height="34" rx="5.5" transform="rotate(8 38 42)" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="34" cy="77" r="4.8" fill="#f3c6a5" stroke="#c28e6e" stroke-width="1.5"/>
+  <rect x="84" y="42" width="11" height="34" rx="5.5" transform="rotate(-8 90 42)" fill="#2563eb" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="94" cy="77" r="4.8" fill="#f3c6a5" stroke="#c28e6e" stroke-width="1.5"/>
+  <!-- Torso / t-shirt -->
+  <path d="M44 44 C44 38, 84 38, 84 44 L80 78 L48 78 Z" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M44 44 C44 38, 64 38, 64 38 L64 78 L48 78 Z" fill="#60a5fa" fill-opacity="0.45"/>
+  <!-- Neck -->
+  <rect x="58" y="32" width="12" height="10" rx="3" fill="#e6b08a"/>
+  <!-- Head -->
+  <circle cx="64" cy="24" r="14" fill="#f3c6a5" stroke="#c28e6e" stroke-width="2"/>
+  <!-- Hair -->
+  <path d="M50 23 C50 11, 78 11, 78 23 C74 17, 54 17, 50 23 Z" fill="#78350f"/>
+  <!-- Friendly face -->
+  <circle cx="59" cy="24" r="1.8" fill="#1e293b"/>
+  <circle cx="69" cy="24" r="1.8" fill="#1e293b"/>
+  <path d="M59 30 Q64 34 69 30" fill="none" stroke="#92400e" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

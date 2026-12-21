@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="108" rx="34" ry="7" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Main ball -->
+  <circle cx="64" cy="60" r="42" fill="#fffbeb" stroke="#cbd5e1" stroke-width="3"/>
+  <!-- Soft spherical shading -->
+  <path d="M98 36 A42 42 0 0 1 36 93 A44 44 0 0 0 98 36 Z" fill="#e2e8f0" fill-opacity="0.8"/>
+  <ellipse cx="48" cy="40" rx="14" ry="8" transform="rotate(-32 48 40)" fill="#ffffff"/>
+  <circle cx="40" cy="48" r="3" fill="#ffffff"/>
+  <!-- Subtle horizontal seam -->
+  <path d="M23 64 Q64 73 105 64" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <!-- Classic 3-star emblem -->
+  <g fill="#f97316">
+    <path d="M64 49 L65.8 54 L71 54 L66.8 57 L68.3 62 L64 59 L59.7 62 L61.2 57 L57 54 L62.2 54 Z"/>
+    <path d="M51 56 L52.1 59 L55.2 59 L52.7 61 L53.6 64 L51 62.2 L48.4 64 L49.3 61 L46.8 59 L49.9 59 Z"/>
+    <path d="M77 56 L78.1 59 L81.2 59 L78.7 61 L79.6 64 L77 62.2 L74.4 64 L75.3 61 L72.8 59 L75.9 59 Z"/>
+  </g>
+</svg>

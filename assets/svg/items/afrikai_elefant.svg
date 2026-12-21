@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <ellipse cx="64" cy="106" rx="48" ry="8" fill="#0f172a" fill-opacity="0.12"/>
+  <!-- Tail -->
+  <path d="M100 62 Q112 72 110 86" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 85 L108 92 M110 85 L113 92" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Legs -->
+  <rect x="44" y="74" width="15" height="30" rx="5" fill="#64748b" stroke="#334155" stroke-width="2.2"/>
+  <rect x="78" y="74" width="16" height="30" rx="5" fill="#64748b" stroke="#334155" stroke-width="2.2"/>
+  <!-- Body -->
+  <path d="M36 52 C42 36, 86 34, 98 52 C104 60, 102 78, 92 84 C76 88, 50 88, 38 82 C30 76, 30 62, 36 52 Z" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
+  <!-- Highlight back -->
+  <path d="M44 45 C58 38, 78 39, 90 48" fill="none" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  <!-- Curved trunk -->
+  <path d="M32 54 C20 58, 12 74, 16 88 C18 94, 26 95, 29 89 C32 82, 26 78, 28 70 C30 64, 38 62, 42 58 Z" fill="#94a3b8" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ivory tusk -->
+  <path d="M30 68 C22 72, 16 70, 12 63 C17 65, 24 64, 30 62 Z" fill="#fefce8" stroke="#a16207" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Head -->
+  <circle cx="40" cy="48" r="18" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
+  <!-- Large African ear -->
+  <path d="M44 34 C60 28, 72 42, 68 58 C64 70, 50 70, 44 60 C40 52, 40 38, 44 34 Z" fill="#7c8ea3" stroke="#334155" stroke-width="2.5"/>
+  <path d="M49 40 C59 38, 64 46, 62 56 C59 62, 51 62, 48 56 Z" fill="#cbd5e1" fill-opacity="0.45"/>
+  <!-- Eye -->
+  <circle cx="34" cy="47" r="2.8" fill="#0f172a"/>
+  <circle cx="33.2" cy="46.2" r="0.9" fill="#ffffff"/>
+  <!-- Toenails -->
+  <path d="M46 101 Q48 98 50 101 M51 101 Q53 98 55 101 M80 101 Q82 98 84 101 M85 101 Q87 98 89 101" fill="#f1f5f9"/>
+</svg>
